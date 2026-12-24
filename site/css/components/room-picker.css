@@ -1,0 +1,79 @@
+.room-picker {
+  display: grid;
+
+  @media (width >= 64rem) {
+    grid-template-columns: 7fr 5fr;
+    align-items: center;
+  }
+}
+
+.room-picker__choice {
+  width: 100%;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 var(--space-4) var(--space-7);
+  border: 0;
+  text-align: center;
+
+  @media (width >= 64rem) {
+    order: 1;
+  }
+}
+
+.room-picker__title {
+  width: 100%;
+  padding: var(--space-7) 0 0;
+}
+
+.room-picker__glasses {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding-top: var(--space-5);
+}
+
+.room-picker__rooms {
+  display: grid;
+}
+
+.room-picker__room {
+  grid-area: 1 / 1;
+  display: grid;
+  visibility: hidden;
+  opacity: 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity 500ms ease,
+      visibility 500ms;
+  }
+}
+
+.room-picker:has(.wine-glass:nth-of-type(1) :checked) .room-picker__room:nth-child(1),
+.room-picker:has(.wine-glass:nth-of-type(2) :checked) .room-picker__room:nth-child(2),
+.room-picker:has(.wine-glass:nth-of-type(3) :checked) .room-picker__room:nth-child(3),
+.room-picker:has(.wine-glass:nth-of-type(4) :checked) .room-picker__room:nth-child(4),
+.room-picker:has(.wine-glass:nth-of-type(5) :checked) .room-picker__room:nth-child(5) {
+  visibility: visible;
+  opacity: 1;
+}
+
+.room-picker__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
+
+.room-picker__link {
+  grid-area: 1 / 1;
+  place-self: end start;
+  padding: var(--space-4) var(--space-5);
+  background: var(--color-surface-plum);
+  color: var(--color-text-inverse);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+
+  --focus-color: var(--color-focus-inverse);
+}

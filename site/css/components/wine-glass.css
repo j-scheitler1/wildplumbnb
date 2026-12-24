@@ -1,0 +1,92 @@
+.wine-glass {
+  --wine-level: 42%;
+
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-2);
+  justify-items: center;
+  padding-block: var(--space-3);
+  border-bottom: 2px solid transparent;
+  color: var(--color-text-muted);
+
+  &:hover {
+    --wine-level: 34%;
+
+    color: var(--color-text);
+  }
+
+  &:has(:checked) {
+    --wine-level: 20%;
+
+    border-color: currentcolor;
+    color: var(--color-text);
+    font-weight: 700;
+  }
+
+  &:has(:focus-visible) {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* Covers the glass so the whole thing can be tapped. */
+.wine-glass__input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+
+.wine-glass__drawing {
+  width: 100%;
+  max-width: 6.5rem;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.wine-glass__wine {
+  fill: var(--wine-color);
+  stroke: none;
+  translate: 0 var(--wine-level);
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition: translate 500ms ease;
+  }
+}
+
+.wine-glass__name {
+  font-size: var(--text-sm);
+
+  @media (width < 48rem) {
+    position: absolute;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    white-space: nowrap;
+  }
+}
+
+.wine-glass--champagne {
+  --wine-color: var(--color-wine-champagne);
+}
+
+.wine-glass--merlot {
+  --wine-color: var(--color-wine-merlot);
+}
+
+.wine-glass--pinot {
+  --wine-color: var(--color-wine-pinot);
+}
+
+.wine-glass--malbec {
+  --wine-color: var(--color-wine-malbec);
+}
+
+.wine-glass--zinfandel {
+  --wine-color: var(--color-wine-zinfandel);
+}

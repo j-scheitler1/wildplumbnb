@@ -25,12 +25,12 @@
     <link rel="stylesheet" href="css/components/button-group.css" />
     <link rel="stylesheet" href="css/components/hero.css" />
     <link rel="stylesheet" href="css/components/hero-story.css" />
-    <link rel="stylesheet" href="css/components/room-index.css" />
-    <link rel="stylesheet" href="css/components/section.css" />
+    <link rel="stylesheet" href="css/components/room-picker.css" />
     <link rel="stylesheet" href="css/components/site-footer.css" />
     <link rel="stylesheet" href="css/components/site-header.css" />
     <link rel="stylesheet" href="css/components/skip-link.css" />
     <link rel="stylesheet" href="css/components/text-link.css" />
+    <link rel="stylesheet" href="css/components/wine-glass.css" />
     <script type="module" src="js/hero-story.js"></script>
     <script type="application/ld+json">
       {
@@ -111,82 +111,142 @@
           </div>
         </div>
       </div>
-      <section class="section">
-        <div class="section__intro"><h2>Five rooms, named for wines</h2></div>
-        <ul class="room-index">
-          <li class="room-index__item">
-            <h3 class="room-index__name">Champagne Suite</h3>
-            <p class="room-index__detail">Two fireplaces, an air-jet tub and 700 square feet</p>
+      <section class="room-picker">
+        <fieldset class="room-picker__choice">
+          <legend class="room-picker__title"><h2>Pick your wine</h2></legend>
+          <div class="room-picker__glasses">
+            <label class="wine-glass wine-glass--champagne"
+              ><input
+                class="wine-glass__input"
+                type="radio"
+                name="room"
+                value="champagne-suite"
+                checked
+              /><svg class="wine-glass__drawing" viewBox="0 0 80 176" aria-hidden="true">
+                <clipPath id="flute-shape">
+                  <path d="M27 10C25 60 27 92 40 100C53 92 55 60 53 10Z" />
+                </clipPath>
+                <g clip-path="url(#flute-shape)">
+                  <rect class="wine-glass__wine" width="80" height="110" />
+                </g>
+                <path d="M27 10C25 60 27 92 40 100C53 92 55 60 53 10ZM40 100V166M24 168H56" /></svg
+              ><span class="wine-glass__name">Champagne</span></label
+            ><label class="wine-glass wine-glass--merlot"
+              ><input class="wine-glass__input" type="radio" name="room" value="merlot-suite" /><svg
+                class="wine-glass__drawing"
+                viewBox="0 0 80 176"
+                aria-hidden="true"
+              >
+                <clipPath id="bowl-shape">
+                  <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20Z" />
+                </clipPath>
+                <g clip-path="url(#bowl-shape)">
+                  <rect class="wine-glass__wine" width="80" height="110" />
+                </g>
+                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+              ><span class="wine-glass__name">Merlot</span></label
+            ><label class="wine-glass wine-glass--pinot"
+              ><input class="wine-glass__input" type="radio" name="room" value="pinot-suite" /><svg
+                class="wine-glass__drawing"
+                viewBox="0 0 80 176"
+                aria-hidden="true"
+              >
+                <g clip-path="url(#bowl-shape)">
+                  <rect class="wine-glass__wine" width="80" height="110" />
+                </g>
+                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+              ><span class="wine-glass__name">Pinot</span></label
+            ><label class="wine-glass wine-glass--malbec"
+              ><input class="wine-glass__input" type="radio" name="room" value="malbec-room" /><svg
+                class="wine-glass__drawing"
+                viewBox="0 0 80 176"
+                aria-hidden="true"
+              >
+                <g clip-path="url(#bowl-shape)">
+                  <rect class="wine-glass__wine" width="80" height="110" />
+                </g>
+                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+              ><span class="wine-glass__name">Malbec</span></label
+            ><label class="wine-glass wine-glass--zinfandel"
+              ><input
+                class="wine-glass__input"
+                type="radio"
+                name="room"
+                value="zinfandel-room"
+              /><svg class="wine-glass__drawing" viewBox="0 0 80 176" aria-hidden="true">
+                <g clip-path="url(#bowl-shape)">
+                  <rect class="wine-glass__wine" width="80" height="110" />
+                </g>
+                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+              ><span class="wine-glass__name">Zinfandel</span></label
+            >
+          </div>
+        </fieldset>
+        <div class="room-picker__rooms">
+          <div class="room-picker__room">
             <img
-              class="room-index__image"
+              class="room-picker__image"
               src="images/champagne-suite-800.webp"
               srcset="images/champagne-suite-800.webp 800w, images/champagne-suite-1536.webp 1536w"
-              sizes="(width >= 48rem) 25vw, 8rem"
+              sizes="(width >= 64rem) 58vw, 100vw"
               width="1536"
               height="2048"
               alt="A large bed under a wood-trimmed tray ceiling, with armchairs beside it"
               loading="lazy"
-            />
-          </li>
-          <li class="room-index__item">
-            <h3 class="room-index__name">Merlot Suite</h3>
-            <p class="room-index__detail">A jetted tub for two and a place to sit</p>
+            /><a class="room-picker__link" href="rooms.html#champagne-suite"
+              >See the Champagne Suite</a
+            >
+          </div>
+          <div class="room-picker__room">
             <img
-              class="room-index__image"
+              class="room-picker__image"
               src="images/merlot-suite-800.webp"
               srcset="images/merlot-suite-800.webp 800w, images/merlot-suite-1100.webp 1100w"
-              sizes="(width >= 48rem) 25vw, 8rem"
+              sizes="(width >= 64rem) 58vw, 100vw"
               width="1100"
               height="733"
               alt="A dark wood bed with a brown cover and two leather armchairs in an alcove"
               loading="lazy"
-            />
-          </li>
-          <li class="room-index__item">
-            <h3 class="room-index__name">Pinot Suite</h3>
-            <p class="room-index__detail">Handicapped-accessible, with drive-up access</p>
+            /><a class="room-picker__link" href="rooms.html#merlot-suite">See the Merlot Suite</a>
+          </div>
+          <div class="room-picker__room">
             <img
-              class="room-index__image"
+              class="room-picker__image"
               src="images/pinot-suite-800.webp"
               srcset="images/pinot-suite-800.webp 800w, images/pinot-suite-1600.webp 1600w"
-              sizes="(width >= 48rem) 25vw, 8rem"
+              sizes="(width >= 64rem) 58vw, 100vw"
               width="1600"
               height="1200"
               alt="A leather sofa and coffee table by glass patio doors, with the bed beyond"
               loading="lazy"
-            />
-          </li>
-          <li class="room-index__item">
-            <h3 class="room-index__name">Malbec Room</h3>
-            <p class="room-index__detail">Queen bed and handmade woodwork</p>
+            /><a class="room-picker__link" href="rooms.html#pinot-suite">See the Pinot Suite</a>
+          </div>
+          <div class="room-picker__room">
             <img
-              class="room-index__image"
+              class="room-picker__image"
               src="images/malbec-room-800.webp"
               srcset="images/malbec-room-800.webp 800w, images/malbec-room-1100.webp 1100w"
-              sizes="(width >= 48rem) 25vw, 8rem"
+              sizes="(width >= 64rem) 58vw, 100vw"
               width="1100"
               height="733"
               alt="A carved wood bed in a room with oak doors and trim"
               loading="lazy"
-            />
-          </li>
-          <li class="room-index__item">
-            <h3 class="room-index__name">Zinfandel Room</h3>
-            <p class="room-index__detail">Queen bed, our smallest room</p>
+            /><a class="room-picker__link" href="rooms.html#malbec-room">See the Malbec Room</a>
+          </div>
+          <div class="room-picker__room">
             <img
-              class="room-index__image"
+              class="room-picker__image"
               src="images/zinfandel-room-800.webp"
               srcset="images/zinfandel-room-800.webp 800w, images/zinfandel-room-1600.webp 1600w"
-              sizes="(width >= 48rem) 25vw, 8rem"
+              sizes="(width >= 64rem) 58vw, 100vw"
               width="1600"
               height="1745"
               alt="A queen bed with a pale floral cover and a tall wood headboard"
               loading="lazy"
-            />
-          </li>
-        </ul>
-        <div class="button-group">
-          <a class="button button--secondary" href="rooms.html">Compare the rooms</a>
+            /><a class="room-picker__link" href="rooms.html#zinfandel-room"
+              >See the Zinfandel Room</a
+            >
+          </div>
         </div>
       </section>
       <section class="boxed-photo boxed-photo--center">
