@@ -1,0 +1,26 @@
+.site-footer {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-7) var(--gutter);
+  background: var(--color-surface-strong);
+  color: var(--color-text-inverse-muted);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 2fr 2fr 1fr 1fr;
+  }
+}
+
+.site-footer__logo {
+  width: var(--width-logo);
+}
+
+.site-footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
+  color: var(--color-text-inverse);
+
+  &:focus-visible {
+    outline-color: currentcolor;
+  }
+}

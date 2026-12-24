@@ -1,0 +1,18 @@
+.section {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-7) var(--gutter);
+}
+
+.section--muted {
+  background: var(--color-surface-muted);
+}
+
+.section__intro {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.section--features {
+  gap: var(--space-7);
+}

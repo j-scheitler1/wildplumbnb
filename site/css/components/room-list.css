@@ -1,0 +1,32 @@
+.room-list {
+  display: grid;
+  gap: var(--space-6) var(--space-5);
+
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.room-list__item {
+  display: grid;
+  gap: var(--space-1);
+  align-content: start;
+
+  @media (width >= 40rem) {
+    grid-column: span 2;
+  }
+}
+
+.room-list__item:nth-child(-n + 2) {
+  @media (width >= 40rem) {
+    grid-column: span 3;
+  }
+}
+
+.room-list__image {
+  width: 100%;
+  margin-bottom: var(--space-3);
+  border-radius: var(--radius-card);
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}

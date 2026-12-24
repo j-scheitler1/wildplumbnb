@@ -1,0 +1,12 @@
+.photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+.photo-pair__image {
+  width: 100%;
+  border-radius: var(--radius-card);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
