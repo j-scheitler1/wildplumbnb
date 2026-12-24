@@ -30,3 +30,14 @@
   gap: var(--space-4);
   justify-items: start;
 }
+
+.feature--wide {
+  @media (width >= 48rem) {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+.feature--wide .feature__image {
+  aspect-ratio: 2 / 1;
+}
