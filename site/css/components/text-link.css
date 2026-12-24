@@ -3,4 +3,9 @@
   align-items: center;
   min-height: var(--size-touch);
   font-weight: 700;
+
+  /* The longest link is wider than the smallest phones. */
+  @media (width >= 22rem) {
+    white-space: nowrap;
+  }
 }
