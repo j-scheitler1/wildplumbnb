@@ -80,10 +80,9 @@
 
 .room-picker__link {
   grid-area: 1 / 1;
-  place-self: end start;
-  padding: var(--space-4) var(--space-5);
-  background: var(--color-haze);
-  backdrop-filter: blur(var(--blur-haze));
+  align-self: end;
+  padding: calc(2 * var(--space-7)) var(--space-5) var(--space-4);
+  background: linear-gradient(to top, var(--color-shade) 5rem, transparent);
   color: var(--color-text-inverse);
   font-family: var(--font-display);
   font-size: var(--text-xl);

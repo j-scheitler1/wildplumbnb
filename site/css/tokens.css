@@ -3,7 +3,6 @@
   --color-surface-plum: #4d2b57;
   --color-surface-plum-deep: #371d40;
   --color-shade: rgb(55 29 64 / 64%);
-  --color-haze: rgb(77 43 87 / 50%);
   --color-wine-champagne: #e8cd86;
   --color-wine-merlot: #6e1f33;
   --color-wine-pinot: #93405a;
@@ -38,7 +37,6 @@
   --radius-input: 0.375rem;
   --radius-card: 0.75rem;
   --radius-full: 999px;
-  --blur-haze: 0.75rem;
   --size-touch: 2.75rem;
   --size-header: 8.125rem;
   --width-page: 76rem;

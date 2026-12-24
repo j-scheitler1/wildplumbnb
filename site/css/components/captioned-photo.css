@@ -1,0 +1,81 @@
+.captioned-photo {
+  display: grid;
+  color: var(--color-text-inverse);
+
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
+}
+
+.captioned-photo__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 38rem;
+  object-fit: cover;
+
+  @media (width >= 64rem) {
+    height: 100%;
+    aspect-ratio: 2 / 1;
+    max-height: 90vh;
+  }
+}
+
+/* The shade fades out past the text, as it does on the page banners. */
+.captioned-photo__text {
+  position: relative;
+  grid-area: 1 / 1;
+  display: grid;
+  gap: var(--space-4);
+  align-content: end;
+  justify-items: start;
+  padding: var(--space-7) var(--gutter);
+  background: linear-gradient(to top, var(--color-shade) 20rem, transparent 32rem);
+
+  @media (width >= 64rem) {
+    grid-template-columns: minmax(0, 28rem);
+    align-content: center;
+    background: linear-gradient(
+      to right,
+      var(--color-shade) calc(var(--gutter) + 28rem),
+      transparent calc(var(--gutter) + 52rem)
+    );
+  }
+}
+
+.captioned-photo--right .captioned-photo__text {
+  @media (width >= 64rem) {
+    justify-content: end;
+    background: linear-gradient(
+      to left,
+      var(--color-shade) calc(var(--gutter) + 28rem),
+      transparent calc(var(--gutter) + 52rem)
+    );
+  }
+}
+
+/* Narrow screens can't fit both signs, so they keep the left one in view. */
+.captioned-photo--sky .captioned-photo__image {
+  height: 40rem;
+  object-position: left bottom;
+
+  @media (width >= 64rem) {
+    height: auto;
+    aspect-ratio: auto;
+    max-height: none;
+  }
+}
+
+.captioned-photo--sky .captioned-photo__text {
+  align-content: start;
+  padding-block: var(--space-6);
+  background: none;
+  color: var(--color-text);
+
+  --accent-color: var(--color-accent);
+  --accent-text: var(--color-accent-text);
+
+  @media (width >= 64rem) {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+  }
+}
