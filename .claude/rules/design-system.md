@@ -10,7 +10,7 @@ paths:
 - **Source of truth:** Pull all colors, spacing and typography from `site/css/tokens.css`. Never hardcode raw hex values or arbitrary pixel values in components.
 - **Color hierarchy:** Few colors, used calmly, so the photos carry the color.
   - Warm white is the background of every page. Don't stripe sections with alternating backgrounds.
-  - Plum fills the header, page tops and footer, and at most one panel in between, beside a photo.
+  - Plum fills the header, page tops, footer and the text boxes on large photos.
   - Gold is the single sharp accent, reserved strictly for primary actions and active states.
 - **Typography:** Use Cormorant Garamond for headings and Mulish for body and UI text, through `--font-display` and `--font-body`. Maintain clear hierarchy with distinct weight and size jumps rather than relying on extra borders or boxes.
   - Cormorant Garamond has thin strokes. Use it only at `24px` and larger, in weight 600 or heavier. Set smaller headings in Mulish.
@@ -31,5 +31,6 @@ paths:
 
 - **Avoid AI clichés:** Never use generic unprompted purple-to-blue gradients, gratuitous drop shadows, or decorative cards where clean typography and whitespace work better.
 - **Avoid templated layouts:** Don't stack rows that alternate photo left, photo right, or put sections in colored boxes. Vary the size of photos and leave space around text.
+- **Text on photos:** Put it in a solid plum box, placed clear of what the photo shows. Large photos meet the section above and below with no gap.
 - **Plain wording:** Name things as the family would, such as "The ceremony". Skip slogans, and say only what is true of this place.
 - **UI copy:** Keep labels concise and action-oriented, such as "Save changes" instead of "Submit".

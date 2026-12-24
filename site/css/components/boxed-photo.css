@@ -1,0 +1,58 @@
+.boxed-photo {
+  display: grid;
+}
+
+.boxed-photo__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  @media (width >= 64rem) {
+    grid-area: 1 / 1;
+    height: 100%;
+    aspect-ratio: 2 / 1;
+    max-height: 90vh;
+  }
+}
+
+.boxed-photo__box {
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  max-width: 30rem;
+  margin: calc(-1 * var(--space-7)) var(--gutter) var(--space-6);
+  padding: var(--space-6);
+  background: var(--color-surface-plum);
+  color: var(--color-text-inverse);
+
+  --focus-color: var(--color-focus-inverse);
+
+  @media (width >= 64rem) {
+    grid-area: 1 / 1;
+    place-self: end start;
+    margin-block: var(--space-7);
+  }
+}
+
+.boxed-photo--right .boxed-photo__box {
+  @media (width >= 64rem) {
+    justify-self: end;
+  }
+}
+
+.boxed-photo--center .boxed-photo__box {
+  @media (width >= 64rem) {
+    justify-self: center;
+  }
+}
+
+.boxed-photo__topic {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.boxed-photo__topic + .boxed-photo__topic {
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-rule);
+}
