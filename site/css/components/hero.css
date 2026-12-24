@@ -18,6 +18,10 @@
   object-position: 50% 40%;
 }
 
+.hero__image--high {
+  object-position: 50% 8%;
+}
+
 /* The shade keeps the text readable over the brightest part of any photo. */
 .hero__panel {
   position: relative;
