@@ -1,10 +1,12 @@
+import { createSmoothScroller } from './smooth-scroller.js';
+
 const LARGE_SCREEN = window.matchMedia(
   '(width >= 64rem) and (height >= 34rem) and (prefers-reduced-motion: no-preference)',
 );
 const EFFORT_TO_MOVE_ON = 220;
 const GIVE_WHILE_PUSHING = 0.2;
 const RELEASE_DELAY = 250;
-const GLIDE_TIME = 900;
+const GLIDE_TIME = 800;
 const LINE_HEIGHT = 40;
 
 function findStops(story) {
@@ -36,25 +38,21 @@ function isVerticalScroll({ ctrlKey, deltaX, deltaY }) {
 
 /* Browsers' own scroll snapping can't set how much effort a step takes. */
 function snapBetweenParts(story) {
+  const scroller = createSmoothScroller();
   let restingPosition = 0;
   let effort = 0;
   let glidingUntil = 0;
   let releaseTimer;
 
-  const glideTo = (top) => {
+  const settleAt = (position) => {
+    restingPosition = position;
     effort = 0;
-    glidingUntil = performance.now() + GLIDE_TIME;
-    window.scrollTo({ top, behavior: 'smooth' });
-  };
-
-  const release = () => {
-    effort = 0;
-    window.scrollTo({ top: restingPosition, behavior: 'smooth' });
+    scroller.scrollTo(position);
   };
 
   const push = (event) => {
     clearTimeout(releaseTimer);
-    if (effort === 0) restingPosition = window.scrollY;
+    if (!scroller.isMoving() && effort === 0) restingPosition = window.scrollY;
 
     const nextStop = findNextStop(findStops(story), restingPosition, event.deltaY > 0);
     if (nextStop === undefined) return;
@@ -63,12 +61,13 @@ function snapBetweenParts(story) {
     effort += pixelsScrolled(event);
 
     if (Math.abs(effort) >= EFFORT_TO_MOVE_ON) {
-      glideTo(nextStop);
+      glidingUntil = performance.now() + GLIDE_TIME;
+      settleAt(nextStop);
       return;
     }
 
-    window.scrollTo({ top: restingPosition + effort * GIVE_WHILE_PUSHING, behavior: 'instant' });
-    releaseTimer = setTimeout(release, RELEASE_DELAY);
+    scroller.scrollTo(restingPosition + effort * GIVE_WHILE_PUSHING);
+    releaseTimer = setTimeout(() => settleAt(restingPosition), RELEASE_DELAY);
   };
 
   const handleWheel = (event) => {
