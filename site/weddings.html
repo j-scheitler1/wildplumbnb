@@ -20,18 +20,19 @@
     <meta property="og:image" content="https://www.thewildplumbnb.org/images/share.jpg" />
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/components/photo-duo.css" />
-    <link rel="stylesheet" href="css/components/skip-link.css" />
     <link rel="stylesheet" href="css/components/button.css" />
     <link rel="stylesheet" href="css/components/button-group.css" />
-    <link rel="stylesheet" href="css/components/text-link.css" />
-    <link rel="stylesheet" href="css/components/site-header.css" />
-    <link rel="stylesheet" href="css/components/site-footer.css" />
+    <link rel="stylesheet" href="css/components/fact-list.css" />
     <link rel="stylesheet" href="css/components/hero.css" />
     <link rel="stylesheet" href="css/components/section.css" />
-    <link rel="stylesheet" href="css/components/feature.css" />
-    <link rel="stylesheet" href="css/components/fact-list.css" />
+    <link rel="stylesheet" href="css/components/site-footer.css" />
+    <link rel="stylesheet" href="css/components/site-header.css" />
+    <link rel="stylesheet" href="css/components/skip-link.css" />
+    <link rel="stylesheet" href="css/components/staggered.css" />
+    <link rel="stylesheet" href="css/components/statement.css" />
+    <link rel="stylesheet" href="css/components/text-link.css" />
     <link rel="stylesheet" href="css/components/to-fill-in.css" />
+    <link rel="stylesheet" href="css/components/wide-photo.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -76,92 +77,72 @@
           </div>
         </div>
       </div>
-      <div class="section">
-        <article class="feature">
+      <p class="statement">
+        We host outdoor weddings on the lawn, with the house and all five bedrooms a few steps away.
+      </p>
+      <div class="staggered">
+        <section class="staggered__item">
           <img
-            class="feature__image"
+            class="staggered__image"
             src="images/wedding-arbor-800.webp"
             srcset="images/wedding-arbor-800.webp 800w, images/wedding-arbor-1600.webp 1600w"
-            sizes="(width >= 48rem) 55vw, 92vw"
+            sizes="(width >= 48rem) 45vw, 92vw"
             width="1600"
             height="1200"
             alt="A timber arbor with a hanging cross in a round garden, overlooking green fields"
             loading="lazy"
           />
-          <div class="feature__text">
-            <h2>The ceremony</h2>
-            <p>
-              The arbor stands in a round garden at the end of the lawn. Behind it there’s nothing
-              but fields.
-            </p>
-          </div>
-        </article>
-      </div>
-      <div class="section section--plum">
-        <article class="feature">
+          <h2>The ceremony</h2>
+          <p>
+            The arbor stands in a round garden at the end of the lawn. Behind it there’s nothing but
+            fields.
+          </p>
+        </section>
+        <section class="staggered__item">
           <img
-            class="feature__image"
-            src="images/firepit-night-800.webp"
-            srcset="images/firepit-night-800.webp 800w, images/firepit-night-1600.webp 1600w"
-            sizes="(width >= 48rem) 55vw, 92vw"
-            width="1600"
-            height="1200"
-            alt="The firepit lit by string lights and a tall flame under a deep blue night sky"
+            class="staggered__image"
+            src="images/event-lawn-800.webp"
+            srcset="images/event-lawn-800.webp 800w, images/event-lawn-960.webp 960w"
+            sizes="(width >= 48rem) 45vw, 92vw"
+            width="960"
+            height="720"
+            alt="The gazebo at sunset, with white event tents and rows of chairs set up on the lawn beside it"
             loading="lazy"
           />
-          <div class="feature__text">
-            <h2>The dance</h2>
+          <h2>The lawn</h2>
+          <p>
+            There’s space for tents and rows of chairs. One wedding here had about 400 guests for
+            the ceremony, reception and dance, with bar service and a food truck.
+          </p>
+        </section>
+      </div>
+      <section class="wide-photo">
+        <img
+          class="wide-photo__image"
+          src="images/firepit-night-800.webp"
+          srcset="images/firepit-night-800.webp 800w, images/firepit-night-1600.webp 1600w"
+          sizes="100vw"
+          width="1600"
+          height="1200"
+          alt="The firepit lit by string lights and a tall flame under a deep blue night sky"
+          loading="lazy"
+        />
+        <div class="wide-photo__text">
+          <h2>The dance</h2>
+          <div class="wide-photo__details">
             <p>
               The firepit area is big enough to be your dance floor, with string lights overhead.
-            </p>
-          </div>
-        </article>
-      </div>
-      <div class="section">
-        <ul class="photo-duo">
-          <li class="photo-duo__item">
-            <img
-              class="photo-duo__image"
-              src="images/event-lawn-800.webp"
-              srcset="images/event-lawn-800.webp 800w, images/event-lawn-960.webp 960w"
-              sizes="(width >= 48rem) 55vw, 92vw"
-              width="960"
-              height="720"
-              alt="The gazebo at sunset, with white event tents and rows of chairs set up on the lawn beside it"
-              loading="lazy"
-            />
-            <h2>The lawn</h2>
-            <p>
-              There’s space for tents and rows of chairs. One wedding here had about 400 guests for
-              the ceremony, reception and dance, with bar service and a food truck.
-            </p>
-          </li>
-          <li class="photo-duo__item">
-            <img
-              class="photo-duo__image"
-              src="images/champagne-suite-800.webp"
-              srcset="images/champagne-suite-800.webp 800w, images/champagne-suite-1536.webp 1536w"
-              sizes="(width >= 48rem) 55vw, 92vw"
-              width="1536"
-              height="2048"
-              alt="A large bed under a wood-trimmed tray ceiling, with armchairs beside it"
-              loading="lazy"
-            />
-            <h2>The bedrooms</h2>
-            <p>
-              Use all five for the weekend: the night before, getting ready, and after the party.
+              When the party’s over, all five bedrooms can be yours for the weekend.
             </p>
             <a class="text-link" href="rooms.html">See the rooms</a>
-          </li>
-        </ul>
-      </div>
-      <section class="section section--tint section--beside">
+          </div>
+        </div>
+      </section>
+      <section class="section section--beside">
         <div class="section__intro">
           <h2>Planning details</h2>
           <p>Call us with your date and guest count.</p>
-          <div class="button-group">
-            <a class="button" href="tel:+14022765435">Call (402) 276-5435</a>
-          </div>
+          <a class="button" href="tel:+14022765435">Call (402) 276-5435</a>
         </div>
         <dl class="fact-list">
           <div class="fact-list__row">

@@ -4,18 +4,6 @@
   padding: var(--space-7) var(--gutter);
 }
 
-.section--tint {
-  background: var(--color-surface-tint);
-}
-
-.section--plum {
-  background: var(--color-surface-plum);
-  color: var(--color-text-inverse);
-
-  --heading-color: currentcolor;
-  --focus-color: var(--color-focus-inverse);
-}
-
 .section--beside {
   @media (width >= 48rem) {
     grid-template-columns: 5fr 7fr;
@@ -25,6 +13,7 @@
 
 .section__intro {
   display: grid;
-  gap: var(--space-3);
+  gap: var(--space-4);
   align-content: start;
+  justify-items: start;
 }

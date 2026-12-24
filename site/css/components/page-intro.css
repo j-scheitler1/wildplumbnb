@@ -7,6 +7,5 @@
   color: var(--color-text-inverse);
   font-size: var(--text-lg);
 
-  --heading-color: currentcolor;
   --focus-color: var(--color-focus-inverse);
 }

@@ -1,25 +1,16 @@
 :root {
-  --color-surface: #fff;
-  --color-surface-tint: #f4e9f3;
+  --color-surface: #f8f5f1;
   --color-surface-plum: #4d2b57;
   --color-surface-plum-deep: #371d40;
   --color-text: #2b1a31;
   --color-text-muted: #665a6a;
   --color-text-inverse: #fff;
-  --color-heading: #4d2b57;
-  --color-rule: color-mix(in srgb, currentcolor 28%, transparent);
+  --color-rule: color-mix(in srgb, currentcolor 25%, transparent);
   --color-accent: #f2b73f;
   --color-accent-hover: #ffd06b;
   --color-accent-text: #2b1a31;
   --color-focus: #4d2b57;
   --color-focus-inverse: #ffd06b;
-
-  /* The rooms are named for wines, so each one has its wine's color. */
-  --color-champagne: #edd9a3;
-  --color-merlot: #6e1f33;
-  --color-pinot: #93405a;
-  --color-malbec: #46213f;
-  --color-zinfandel: #a8394a;
   --font-display: 'Cormorant Garamond', georgia, serif;
   --font-body: mulish, system-ui, sans-serif;
   --text-sm: 0.9375rem;
@@ -28,7 +19,9 @@
   --text-xl: 1.75rem;
   --text-2xl: clamp(2.125rem, 1.75rem + 1.6vw, 3rem);
   --text-3xl: clamp(2.5rem, 1.9rem + 2.6vw, 4rem);
+  --text-4xl: clamp(2.5rem, 0.5rem + 9vw, 8rem);
   --leading-tight: 1.08;
+  --leading-snug: 1.25;
   --leading-body: 1.6;
   --space-1: 0.25rem;
   --space-2: 0.5rem;

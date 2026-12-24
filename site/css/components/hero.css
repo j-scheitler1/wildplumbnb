@@ -5,7 +5,6 @@
   background: var(--color-surface-plum);
   color: var(--color-text-inverse);
 
-  --heading-color: currentcolor;
   --focus-color: var(--color-focus-inverse);
 
   @media (width >= 64rem) {

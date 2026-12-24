@@ -1,0 +1,9 @@
+.statement {
+  max-width: none;
+  padding: var(--space-7) var(--gutter);
+  font-family: var(--font-display);
+  font-size: var(--text-2xl);
+  font-weight: 600;
+  line-height: var(--leading-snug);
+  text-wrap: balance;
+}
