@@ -41,9 +41,15 @@
   --radius-card: 0.75rem;
   --radius-full: 999px;
   --size-touch: 2.75rem;
-  --size-header: 5.5rem;
+  --size-header: 8.125rem;
   --width-page: 76rem;
   --width-text: 36rem;
   --width-logo: 9.5rem;
   --gutter: max(var(--space-4), 4vw, (100vw - var(--width-page)) / 2);
+}
+
+@media (width >= 48rem) {
+  :root {
+    --size-header: 5rem;
+  }
 }

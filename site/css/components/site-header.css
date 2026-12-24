@@ -3,6 +3,7 @@
   grid-template-columns: 1fr auto;
   gap: var(--space-2) var(--space-4);
   align-items: center;
+  min-height: var(--size-header);
   padding: var(--space-3) var(--gutter);
   background: var(--color-surface-plum-deep);
   color: var(--color-text-inverse);
