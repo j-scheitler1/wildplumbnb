@@ -11,7 +11,7 @@ paths:
 - **Color hierarchy:** Few colors, used calmly, so the photos carry the color.
   - Warm white is the background of every page. Don't stripe sections with alternating backgrounds.
   - Plum fills the header, page tops, footer and the text boxes on large photos.
-  - The accent is leaf green on plum and plum on warm white, reserved strictly for primary actions, active states and focus rings. No yellow, gold or pink.
+  - The accent is white on plum and plum on warm white, reserved strictly for primary actions, active states and focus rings. No yellow, gold or pink.
   - Wine colors appear only as the wine in the room picker's glasses.
 - **Typography:** Use Cormorant Garamond for headings and Mulish for body and UI text, through `--font-display` and `--font-body`. Maintain clear hierarchy with distinct weight and size jumps rather than relying on extra borders or boxes.
   - Cormorant Garamond has thin strokes. Use it only at `24px` and larger, in weight 600 or heavier. Set smaller headings in Mulish.
