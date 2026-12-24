@@ -11,6 +11,10 @@
   }
 }
 
+.section--beside:has(.section__image) {
+  align-items: center;
+}
+
 .section__intro {
   display: grid;
   gap: var(--space-4);
@@ -20,4 +24,10 @@
 
 .section__lead {
   font-size: var(--text-lg);
+}
+
+.section__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
 }
