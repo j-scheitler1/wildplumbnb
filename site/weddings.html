@@ -25,13 +25,15 @@
     <link rel="stylesheet" href="css/components/captioned-photo.css" />
     <link rel="stylesheet" href="css/components/fact-list.css" />
     <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/hero-story.css" />
     <link rel="stylesheet" href="css/components/section.css" />
     <link rel="stylesheet" href="css/components/site-footer.css" />
     <link rel="stylesheet" href="css/components/site-header.css" />
     <link rel="stylesheet" href="css/components/skip-link.css" />
-    <link rel="stylesheet" href="css/components/staggered.css" />
     <link rel="stylesheet" href="css/components/text-link.css" />
     <link rel="stylesheet" href="css/components/to-fill-in.css" />
+    <link rel="stylesheet" href="css/components/wedding-weekend.css" />
+    <script type="module" src="js/hero-story.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -57,66 +59,91 @@
       <a class="button" href="contact.html">Check dates</a>
     </header>
     <main id="main">
-      <div class="hero">
-        <img
-          class="hero__image"
-          src="images/wedding-aisle-800.webp"
-          srcset="images/wedding-aisle-800.webp 800w, images/wedding-aisle-2048.webp 2048w"
-          sizes="100vw"
-          width="2048"
-          height="1536"
-          alt="White antique doors with red and green flowers, open onto a grass aisle between rows of chairs that leads to the arbor"
-          fetchpriority="high"
-        />
-        <div class="hero__panel">
-          <h1>Outdoor weddings near Columbus, Nebraska</h1>
-          <p>A grass aisle, a timber arbor and open country behind you.</p>
-          <div class="button-group">
-            <a class="button" href="contact.html#events">Ask about your date</a>
+      <div class="hero-story" data-hero-story>
+        <div class="hero" data-hero>
+          <img
+            class="hero__image"
+            src="images/wedding-aisle-800.webp"
+            srcset="images/wedding-aisle-800.webp 800w, images/wedding-aisle-2048.webp 2048w"
+            sizes="100vw"
+            width="2048"
+            height="1536"
+            alt="White antique doors with red and green flowers, open onto a grass aisle between rows of chairs that leads to the arbor"
+            fetchpriority="high"
+          />
+          <div class="hero__panel">
+            <h1>Outdoor weddings near Columbus, Nebraska</h1>
+            <p>A grass aisle, a timber arbor and open country behind you.</p>
+            <div class="button-group">
+              <a class="button" href="contact.html#events">Ask about your date</a>
+            </div>
+          </div>
+          <div class="hero__panel hero-story__next">
+            <h2>Your wedding, all in one place</h2>
+            <p>
+              Hold the ceremony on the lawn and the dance at the firepit, with the house and all
+              five bedrooms a few steps away.
+            </p>
           </div>
         </div>
       </div>
-      <section class="section section--beside">
-        <div class="section__intro"><h2>Your wedding, all in one place</h2></div>
-        <p class="section__lead">
-          Hold the ceremony on the lawn and the dance at the firepit, with the house and all five
-          bedrooms a few steps away.
-        </p>
-      </section>
-      <div class="staggered">
-        <section class="staggered__item">
+      <div class="wedding-weekend">
+        <section class="wedding-weekend__part">
           <img
-            class="staggered__image"
+            class="wedding-weekend__image wedding-weekend__image--low"
+            src="images/champagne-suite-800.webp"
+            srcset="images/champagne-suite-800.webp 800w, images/champagne-suite-1536.webp 1536w"
+            sizes="(width >= 64rem) 60vw, 92vw"
+            width="1536"
+            height="2048"
+            alt="A large bed under a wood-trimmed tray ceiling, with armchairs beside it"
+            loading="lazy"
+          />
+          <div class="wedding-weekend__text">
+            <h2>The night before</h2>
+            <p>
+              All five bedrooms can be yours for the weekend, so the people closest to you wake up
+              where the wedding is.
+            </p>
+            <a class="text-link" href="rooms.html">See the rooms</a>
+          </div>
+        </section>
+        <section class="wedding-weekend__part">
+          <img
+            class="wedding-weekend__image"
             src="images/wedding-arbor-800.webp"
             srcset="images/wedding-arbor-800.webp 800w, images/wedding-arbor-1600.webp 1600w"
-            sizes="(width >= 48rem) 45vw, 92vw"
+            sizes="(width >= 64rem) 60vw, 92vw"
             width="1600"
             height="1200"
             alt="A timber arbor with a hanging cross in a round garden, overlooking green fields"
             loading="lazy"
           />
-          <h2>The ceremony</h2>
-          <p>
-            The arbor stands in a round garden at the end of the lawn. Behind it there’s nothing but
-            fields.
-          </p>
+          <div class="wedding-weekend__text">
+            <h2>The ceremony</h2>
+            <p>
+              Walk down the lawn to the arbor, in a round garden with nothing but fields behind it.
+            </p>
+          </div>
         </section>
-        <section class="staggered__item">
+        <section class="wedding-weekend__part">
           <img
-            class="staggered__image"
+            class="wedding-weekend__image"
             src="images/event-lawn-800.webp"
             srcset="images/event-lawn-800.webp 800w, images/event-lawn-960.webp 960w"
-            sizes="(width >= 48rem) 45vw, 92vw"
+            sizes="(width >= 64rem) 60vw, 92vw"
             width="960"
             height="720"
             alt="The gazebo at sunset, with white event tents and rows of chairs set up on the lawn beside it"
             loading="lazy"
           />
-          <h2>The lawn</h2>
-          <p>
-            There’s space for tents and rows of chairs. One wedding here had about 400 guests for
-            the ceremony, reception and dance, with bar service and a food truck.
-          </p>
+          <div class="wedding-weekend__text">
+            <h2>The reception</h2>
+            <p>
+              There’s space on the lawn for tents. One wedding here had about 400 guests for the
+              ceremony, reception and dance, with bar service and a food truck.
+            </p>
+          </div>
         </section>
       </div>
       <section class="captioned-photo captioned-photo--right">
@@ -132,11 +159,7 @@
         />
         <div class="captioned-photo__text">
           <h2>The dance</h2>
-          <p>
-            The firepit area is big enough to be your dance floor, with string lights overhead. When
-            the party’s over, all five bedrooms can be yours for the weekend.
-          </p>
-          <a class="text-link" href="rooms.html">See the rooms</a>
+          <p>The firepit area is big enough to be your dance floor, with string lights overhead.</p>
         </div>
       </section>
       <section class="section section--beside">

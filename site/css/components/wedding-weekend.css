@@ -1,0 +1,71 @@
+.wedding-weekend {
+  display: grid;
+  gap: var(--space-7);
+  padding: var(--space-7) var(--gutter);
+
+  --photo-height: min(100svh - var(--size-header) - 2 * var(--space-6), 48rem);
+
+  @media (width >= 64rem) {
+    grid-template-columns: 4fr 8fr;
+    grid-template-rows: repeat(3, auto);
+    row-gap: 20svh;
+  }
+}
+
+.wedding-weekend__part {
+  display: grid;
+  gap: var(--space-4);
+
+  @media (width >= 64rem) {
+    display: contents;
+  }
+}
+
+.wedding-weekend__text {
+  display: grid;
+  gap: var(--space-4);
+  align-content: center;
+  justify-items: start;
+
+  @media (width >= 64rem) {
+    grid-column: 1;
+    min-height: var(--photo-height);
+  }
+}
+
+/* Each photo stays pinned to the last row, so the next one slides up over it. */
+.wedding-weekend__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  @media (width >= 64rem) {
+    position: sticky;
+    top: calc(var(--size-header) + var(--space-6));
+    grid-column: 2;
+    height: var(--photo-height);
+    aspect-ratio: auto;
+  }
+}
+
+.wedding-weekend__part:nth-child(1) .wedding-weekend__image {
+  @media (width >= 64rem) {
+    grid-row: 1 / -1;
+  }
+}
+
+.wedding-weekend__part:nth-child(2) .wedding-weekend__image {
+  @media (width >= 64rem) {
+    grid-row: 2 / -1;
+  }
+}
+
+.wedding-weekend__part:nth-child(3) .wedding-weekend__image {
+  @media (width >= 64rem) {
+    grid-row: 3 / -1;
+  }
+}
+
+.wedding-weekend__image--low {
+  object-position: 50% 62%;
+}
