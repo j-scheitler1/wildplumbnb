@@ -17,3 +17,7 @@
   align-content: start;
   justify-items: start;
 }
+
+.section__lead {
+  font-size: var(--text-lg);
+}
