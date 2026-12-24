@@ -1,0 +1,7 @@
+.page-intro {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+  padding: var(--space-7) var(--gutter) 0;
+  font-size: var(--text-lg);
+}

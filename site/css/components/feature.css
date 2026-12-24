@@ -1,0 +1,32 @@
+.feature {
+  display: grid;
+  gap: var(--space-5);
+  align-items: center;
+
+  @media (width >= 48rem) {
+    grid-template-columns: 7fr 5fr;
+    gap: var(--space-7);
+  }
+}
+
+.feature--image-right {
+  @media (width >= 48rem) {
+    --feature-image-order: 1;
+
+    grid-template-columns: 5fr 7fr;
+  }
+}
+
+.feature__image {
+  width: 100%;
+  border-radius: var(--radius-card);
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  order: var(--feature-image-order, 0);
+}
+
+.feature__text {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
