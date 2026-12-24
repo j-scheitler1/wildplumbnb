@@ -20,6 +20,10 @@
     <meta property="og:image" content="https://www.thewildplumbnb.org/images/share.jpg" />
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components/photo-duo.css" />
+    <link rel="stylesheet" href="css/components/wide-photo.css" />
+    <link rel="stylesheet" href="css/components/wine-color.css" />
+    <link rel="stylesheet" href="css/components/room-card.css" />
     <link rel="stylesheet" href="css/components/skip-link.css" />
     <link rel="stylesheet" href="css/components/button.css" />
     <link rel="stylesheet" href="css/components/button-group.css" />
@@ -28,8 +32,7 @@
     <link rel="stylesheet" href="css/components/site-footer.css" />
     <link rel="stylesheet" href="css/components/hero.css" />
     <link rel="stylesheet" href="css/components/section.css" />
-    <link rel="stylesheet" href="css/components/feature.css" />
-    <link rel="stylesheet" href="css/components/room-list.css" />
+    <link rel="stylesheet" href="css/components/fact-list.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -60,7 +63,7 @@
       <a class="site-header__home" href="index.html" aria-current="page"
         ><img
           class="site-header__logo"
-          src="images/logo-plum.webp"
+          src="images/logo-light.webp"
           width="753"
           height="267"
           alt="The Wild Plum, beyond bed and breakfast: home"
@@ -89,59 +92,61 @@
         />
         <div class="hero__panel">
           <h1>A country bed and breakfast near Columbus, Nebraska</h1>
-          <p>Five rooms, a gourmet breakfast and a firepit that looks out over the fields.</p>
+          <p>
+            Five rooms named for wines, a gourmet breakfast, and a firepit that looks out over the
+            fields.
+          </p>
           <div class="button-group">
             <a class="button" href="contact.html">Check dates</a
             ><a class="button button--secondary" href="rooms.html">See the rooms</a>
           </div>
         </div>
       </div>
-      <div class="section section--features">
-        <article class="feature feature--image-right">
-          <img
-            class="feature__image"
-            src="images/firepit-night-800.webp"
-            srcset="images/firepit-night-800.webp 800w, images/firepit-night-1600.webp 1600w"
-            sizes="(width >= 48rem) 55vw, 92vw"
-            width="1600"
-            height="1200"
-            alt="The firepit patio lit by string lights and a tall flame under a deep blue night sky"
-            loading="lazy"
-          />
-          <div class="feature__text">
-            <h2>Stay the night</h2>
-            <p>Start your stay with a glass of wine and an hors d’oeuvre.</p>
-            <p>
-              Settle into the sunroom, or sit by the firepit when the weather allows. The house
-              sleeps 12 or more comfortably, so there is room to bring friends.
-            </p>
-            <a class="text-link" href="rooms.html">What’s in each room</a>
-          </div>
-        </article>
-        <article class="feature">
-          <img
-            class="feature__image"
-            src="images/breakfast-baking-800.webp"
-            srcset="images/breakfast-baking-800.webp 800w, images/breakfast-baking-1600.webp 1600w"
-            sizes="(width >= 48rem) 55vw, 92vw"
-            width="1600"
-            height="1200"
-            alt="Hands rolling dough on a floured counter beside a tray of unbaked crescent rolls"
-            loading="lazy"
-          />
-          <div class="feature__text">
-            <h2>Wake up to breakfast</h2>
-            <p>A gourmet breakfast is part of every stay.</p>
-            <a class="button" href="contact.html">Check dates</a>
-          </div>
-        </article>
-      </div>
-      <section class="section section--muted">
-        <div class="section__intro"><h2>Five rooms, each one different</h2></div>
-        <ul class="room-list">
-          <li class="room-list__item">
+      <section class="section section--tint">
+        <div class="section__intro"><h2>What comes with your room</h2></div>
+        <ul class="photo-duo">
+          <li class="photo-duo__item">
             <img
-              class="room-list__image"
+              class="photo-duo__image"
+              src="images/firepit-night-800.webp"
+              srcset="images/firepit-night-800.webp 800w, images/firepit-night-1600.webp 1600w"
+              sizes="(width >= 48rem) 55vw, 92vw"
+              width="1600"
+              height="1200"
+              alt="The firepit lit by string lights and a tall flame under a deep blue night sky"
+              loading="lazy"
+            />
+            <h3>In the evening</h3>
+            <p>
+              Have a glass of wine and an hors d’oeuvre, then sit by the firepit if the weather
+              allows. There’s a sunroom too.
+            </p>
+          </li>
+          <li class="photo-duo__item">
+            <img
+              class="photo-duo__image"
+              src="images/breakfast-baking-800.webp"
+              srcset="
+                images/breakfast-baking-800.webp   800w,
+                images/breakfast-baking-1600.webp 1600w
+              "
+              sizes="(width >= 48rem) 55vw, 92vw"
+              width="1600"
+              height="1200"
+              alt="Hands rolling dough on a floured counter beside a tray of unbaked crescent rolls"
+              loading="lazy"
+            />
+            <h3>In the morning</h3>
+            <p>Come to the table for a gourmet breakfast.</p>
+          </li>
+        </ul>
+      </section>
+      <section class="section">
+        <div class="section__intro"><h2>Five rooms, named for wines</h2></div>
+        <ul class="room-card-list">
+          <li class="room-card wine-color wine-color--champagne">
+            <img
+              class="room-card__image"
               src="images/champagne-suite-800.webp"
               srcset="images/champagne-suite-800.webp 800w, images/champagne-suite-1536.webp 1536w"
               sizes="(width >= 40rem) 45vw, 92vw"
@@ -150,12 +155,14 @@
               alt="A large bed under a wood-trimmed tray ceiling, with armchairs beside it"
               loading="lazy"
             />
-            <h3>Champagne Suite</h3>
-            <p>700 square feet for two, with two fireplaces and an air-jet tub</p>
+            <div class="room-card__text">
+              <h3>Champagne Suite</h3>
+              <p>Two fireplaces, an air-jet tub and 700 square feet</p>
+            </div>
           </li>
-          <li class="room-list__item">
+          <li class="room-card wine-color wine-color--merlot">
             <img
-              class="room-list__image"
+              class="room-card__image"
               src="images/merlot-suite-800.webp"
               srcset="images/merlot-suite-800.webp 800w, images/merlot-suite-1100.webp 1100w"
               sizes="(width >= 40rem) 45vw, 92vw"
@@ -164,12 +171,14 @@
               alt="A dark wood bed with a brown cover and two leather armchairs in an alcove"
               loading="lazy"
             />
-            <h3>Merlot Suite</h3>
-            <p>A two-person jetted tub and a seating area</p>
+            <div class="room-card__text">
+              <h3>Merlot Suite</h3>
+              <p>A jetted tub for two and a place to sit</p>
+            </div>
           </li>
-          <li class="room-list__item">
+          <li class="room-card wine-color wine-color--pinot">
             <img
-              class="room-list__image"
+              class="room-card__image"
               src="images/pinot-suite-800.webp"
               srcset="images/pinot-suite-800.webp 800w, images/pinot-suite-1600.webp 1600w"
               sizes="(width >= 40rem) 45vw, 92vw"
@@ -178,12 +187,14 @@
               alt="A leather sofa and coffee table by glass patio doors, with the bed beyond"
               loading="lazy"
             />
-            <h3>Pinot Suite</h3>
-            <p>Handicapped-accessible, with drive-up access</p>
+            <div class="room-card__text">
+              <h3>Pinot Suite</h3>
+              <p>Handicapped-accessible, with drive-up access</p>
+            </div>
           </li>
-          <li class="room-list__item">
+          <li class="room-card wine-color wine-color--malbec">
             <img
-              class="room-list__image"
+              class="room-card__image"
               src="images/malbec-room-800.webp"
               srcset="images/malbec-room-800.webp 800w, images/malbec-room-1100.webp 1100w"
               sizes="(width >= 40rem) 45vw, 92vw"
@@ -192,12 +203,14 @@
               alt="A carved wood bed in a room with oak doors and trim"
               loading="lazy"
             />
-            <h3>Malbec Room</h3>
-            <p>A queen room with handmade woodwork</p>
+            <div class="room-card__text">
+              <h3>Malbec Room</h3>
+              <p>Queen bed and handmade woodwork</p>
+            </div>
           </li>
-          <li class="room-list__item">
+          <li class="room-card wine-color wine-color--zinfandel">
             <img
-              class="room-list__image"
+              class="room-card__image"
               src="images/zinfandel-room-800.webp"
               srcset="images/zinfandel-room-800.webp 800w, images/zinfandel-room-1600.webp 1600w"
               sizes="(width >= 40rem) 45vw, 92vw"
@@ -206,86 +219,90 @@
               alt="A queen bed with a pale floral cover and a tall wood headboard"
               loading="lazy"
             />
-            <h3>Zinfandel Room</h3>
-            <p>Our smallest room, with a queen bed</p>
+            <div class="room-card__text">
+              <h3>Zinfandel Room</h3>
+              <p>Queen bed, our smallest room</p>
+            </div>
           </li>
         </ul>
         <div class="button-group">
           <a class="button button--secondary" href="rooms.html">Compare the rooms</a>
         </div>
       </section>
-      <div class="section section--features">
-        <article class="feature">
-          <img
-            class="feature__image"
-            src="images/wedding-aisle-800.webp"
-            srcset="images/wedding-aisle-800.webp 800w, images/wedding-aisle-1600.webp 1600w"
-            sizes="(width >= 48rem) 55vw, 92vw"
-            width="1600"
-            height="1200"
-            alt="White antique doors with red and green flowers, open onto a grass aisle between rows of chairs that leads to the arbor"
-            loading="lazy"
-          />
-          <div class="feature__text">
-            <h2>Weddings with a view for miles</h2>
+      <section class="section section--plum">
+        <div class="section__intro"><h2>Celebrate here</h2></div>
+        <ul class="photo-duo">
+          <li class="photo-duo__item">
+            <img
+              class="photo-duo__image"
+              src="images/wedding-aisle-800.webp"
+              srcset="images/wedding-aisle-800.webp 800w, images/wedding-aisle-1600.webp 1600w"
+              sizes="(width >= 48rem) 55vw, 92vw"
+              width="1600"
+              height="1200"
+              alt="White antique doors with red and green flowers, open onto a grass aisle between rows of chairs that leads to the arbor"
+              loading="lazy"
+            />
+            <h3>Weddings</h3>
             <p>
-              Hold the ceremony at the garden arbor, dance at the firepit and stay the weekend in
-              all five bedrooms.
+              Walk down the lawn to an arbor with miles of fields behind it. One wedding here had
+              about 400 guests.
             </p>
             <a class="text-link" href="weddings.html">Plan a wedding here</a>
-          </div>
-        </article>
-        <article class="feature feature--image-right">
-          <img
-            class="feature__image"
-            src="images/dining-room-800.webp"
-            srcset="images/dining-room-800.webp 800w, images/dining-room-1125.webp 1125w"
-            sizes="(width >= 48rem) 55vw, 92vw"
-            width="1125"
-            height="828"
-            alt="Round tables with white cloths and place settings beside a stone fireplace"
-            loading="lazy"
-          />
-          <div class="feature__text">
-            <h2>Showers and parties</h2>
-            <p>
-              Celebrate a bride, a new baby or a graduate. You are welcome to bring your own food,
-              desserts and decorations to a shower.
-            </p>
+          </li>
+          <li class="photo-duo__item">
+            <img
+              class="photo-duo__image"
+              src="images/dining-room-800.webp"
+              srcset="images/dining-room-800.webp 800w, images/dining-room-1125.webp 1125w"
+              sizes="(width >= 48rem) 55vw, 92vw"
+              width="1125"
+              height="828"
+              alt="Round tables with white cloths and place settings beside a stone fireplace"
+              loading="lazy"
+            />
+            <h3>Showers and parties</h3>
+            <p>Bridal showers seat up to 32. Bring your own food, desserts and decorations.</p>
             <a class="text-link" href="parties.html">Plan a shower or party</a>
+          </li>
+        </ul>
+      </section>
+      <img
+        class="wide-photo"
+        src="images/driveway-800.webp"
+        srcset="images/driveway-800.webp 800w, images/driveway-1600.webp 1600w"
+        sizes="100vw"
+        width="1600"
+        height="802"
+        alt="A gravel drive running between two white Wild Plum signs, past fields of corn and soybeans, to the house"
+        loading="lazy"
+      />
+      <section class="section section--tint section--beside">
+        <div class="section__intro">
+          <h2>Turn in between the white signs</h2>
+          <p>We’re off Highway 81, north of Columbus.</p>
+          <div class="button-group">
+            <a class="button" href="contact.html">Check dates</a
+            ><a
+              class="button button--secondary"
+              href="https://www.google.com/maps/search/?api=1&amp;query=30429+257+Ave%2C+Platte+Center%2C+NE+68653"
+              >Get directions</a
+            >
           </div>
-        </article>
-      </div>
-      <div class="section section--muted">
-        <article class="feature feature--wide">
-          <img
-            class="feature__image"
-            src="images/driveway-800.webp"
-            srcset="images/driveway-800.webp 800w, images/driveway-1600.webp 1600w"
-            sizes="92vw"
-            width="1600"
-            height="802"
-            alt="A gravel drive running between two white Wild Plum signs, past fields of corn and soybeans, to the house"
-            loading="lazy"
-          />
-          <div class="feature__text">
-            <h2>In the country, close to Columbus</h2>
-            <p>
-              You’ll find us off Highway 81, north of Columbus. Turn in between the white Wild Plum
-              signs.
-            </p>
-            <address>30429 257 Ave<br />Platte Center, NE 68653</address>
-            <div class="button-group">
-              <a class="button" href="contact.html">Check dates</a
-              ><a
-                class="button button--secondary"
-                href="https://www.google.com/maps/search/?api=1&amp;query=30429+257+Ave%2C+Platte+Center%2C+NE+68653"
-                >Get directions</a
-              >
-            </div>
+        </div>
+        <dl class="fact-list">
+          <div class="fact-list__row">
+            <dt class="fact-list__term">Address</dt>
+            <dd>
+              <address>30429 257 Ave<br />Platte Center, NE 68653</address>
+            </dd>
           </div>
-        </article>
-      </div>
+          <div class="fact-list__row">
+            <dt class="fact-list__term">Phone</dt>
+            <dd><a class="fact-list__link" href="tel:+14022765435">(402) 276-5435</a></dd>
+          </div>
+        </dl>
+      </section>
     </main>
     <footer class="site-footer">
       <img

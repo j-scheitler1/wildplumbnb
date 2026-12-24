@@ -18,23 +18,19 @@
   }
 
   &:active {
-    border-color: var(--color-text);
-    background: var(--color-text);
+    border-color: var(--color-surface);
+    background: var(--color-surface);
   }
 }
 
 .button--secondary {
-  border-color: var(--color-border-strong);
-  background: var(--color-surface);
-  color: var(--color-text);
+  border-color: currentcolor;
+  background: transparent;
+  color: inherit;
 
-  &:hover {
-    border-color: var(--color-text);
-    background: var(--color-surface-muted);
-  }
-
+  &:hover,
   &:active {
-    border-color: var(--color-text);
-    background: var(--color-border);
+    border-color: currentcolor;
+    background: var(--color-rule);
   }
 }

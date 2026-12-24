@@ -4,15 +4,27 @@
   padding: var(--space-7) var(--gutter);
 }
 
-.section--muted {
-  background: var(--color-surface-muted);
+.section--tint {
+  background: var(--color-surface-tint);
+}
+
+.section--plum {
+  background: var(--color-surface-plum);
+  color: var(--color-text-inverse);
+
+  --heading-color: currentcolor;
+  --focus-color: var(--color-focus-inverse);
+}
+
+.section--beside {
+  @media (width >= 48rem) {
+    grid-template-columns: 5fr 7fr;
+    gap: var(--space-7);
+  }
 }
 
 .section__intro {
   display: grid;
   gap: var(--space-3);
-}
-
-.section--features {
-  gap: var(--space-7);
+  align-content: start;
 }

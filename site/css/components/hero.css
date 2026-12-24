@@ -1,5 +1,10 @@
 .hero {
   display: grid;
+  background: var(--color-surface-plum);
+  color: var(--color-text-inverse);
+
+  --heading-color: currentcolor;
+  --focus-color: var(--color-focus-inverse);
 
   @media (width >= 64rem) {
     grid-template-columns: var(--gutter) minmax(0, 34rem) 1fr;
@@ -29,7 +34,7 @@
   display: grid;
   gap: var(--space-4);
   justify-items: start;
-  padding: var(--space-5) var(--gutter) 0;
+  padding: var(--space-5) var(--gutter) var(--space-6);
   font-size: var(--text-lg);
 
   @media (width >= 64rem) {

@@ -1,0 +1,26 @@
+.photo-duo {
+  display: grid;
+  gap: var(--space-6) var(--space-5);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.photo-duo__item {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  justify-items: start;
+}
+
+.photo-duo__image {
+  width: 100%;
+  border-radius: var(--radius-card);
+  aspect-ratio: 7 / 5;
+  object-fit: cover;
+
+  .photo-duo__item:last-child & {
+    aspect-ratio: 1;
+  }
+}
