@@ -1,5 +1,5 @@
 .wine-glass {
-  --wine-level: 42%;
+  --wine-level: 53%;
 
   position: relative;
   display: grid;
@@ -17,13 +17,13 @@
   }
 
   &:hover {
-    --wine-level: 34%;
+    --wine-level: 46%;
 
     color: var(--color-text);
   }
 
   &:has(:checked) {
-    --wine-level: 20%;
+    --wine-level: 33%;
 
     border-color: currentcolor;
     color: var(--color-text);
@@ -64,9 +64,69 @@
   fill: var(--wine-color);
   stroke: none;
   translate: 0 var(--wine-level);
+  transform-origin: 40px 0;
 
   @media (prefers-reduced-motion: no-preference) {
-    transition: translate 500ms ease;
+    transition: translate 700ms ease-out;
+  }
+}
+
+.wine-glass__depth {
+  stop-color: var(--color-text);
+}
+
+.wine-glass__surface {
+  fill: color-mix(in srgb, var(--wine-color) 72%, var(--color-surface));
+}
+
+.wine-glass__shine {
+  stroke: var(--color-shine);
+  stroke-width: 4;
+}
+
+.wine-glass__bubble {
+  fill: var(--color-shine);
+}
+
+.wine-glass :checked + .wine-glass__drawing .wine-glass__wine {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: wine-sway 1400ms ease-out;
+  }
+}
+
+.wine-glass :checked + .wine-glass__drawing .wine-glass__bubble {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: bubble-rise 1600ms ease-in 3;
+  }
+}
+
+@keyframes wine-sway {
+  20% {
+    rotate: 7deg;
+  }
+
+  45% {
+    rotate: -5deg;
+  }
+
+  70% {
+    rotate: 2deg;
+  }
+}
+
+@keyframes bubble-rise {
+  0% {
+    translate: 0 30px;
+    opacity: 0;
+  }
+
+  40% {
+    opacity: 1;
+  }
+
+  100% {
+    translate: 0 -8px;
+    opacity: 0;
   }
 }
 

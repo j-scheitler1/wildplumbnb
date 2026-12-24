@@ -123,50 +123,94 @@
                 name="room"
                 value="champagne-suite"
                 checked
-              /><svg class="wine-glass__drawing" viewBox="0 0 80 176" aria-hidden="true">
-                <clipPath id="flute-shape">
-                  <path d="M27 10C25 60 27 92 40 100C53 92 55 60 53 10Z" />
+              /><svg class="wine-glass__drawing" viewBox="0 0 80 146" aria-hidden="true">
+                <linearGradient id="wine-depth">
+                  <stop class="wine-glass__depth" stop-opacity="0.3" />
+                  <stop class="wine-glass__depth" offset="0.4" stop-opacity="0" />
+                  <stop class="wine-glass__depth" offset="1" stop-opacity="0.45" />
+                </linearGradient>
+                <clipPath id="champagne-bowl">
+                  <path d="M28 8C25 50 27 90 40 104C53 90 55 50 52 8Z" />
                 </clipPath>
-                <g clip-path="url(#flute-shape)">
-                  <rect class="wine-glass__wine" width="80" height="110" />
+                <g clip-path="url(#champagne-bowl)">
+                  <g class="wine-glass__wine">
+                    <rect x="-20" width="120" height="120" />
+                    <rect x="26.8" width="26.4" height="120" fill="url(#wine-depth)" />
+                    <ellipse class="wine-glass__surface" cx="40" rx="13.1" ry="4" />
+                    <circle class="wine-glass__bubble" cx="36" cy="48" r="1.4" />
+                    <circle class="wine-glass__bubble" cx="43" cy="38" r="1.7" />
+                    <circle class="wine-glass__bubble" cx="39" cy="28" r="1.3" />
+                    <circle class="wine-glass__bubble" cx="45" cy="20" r="1.5" />
+                    <circle class="wine-glass__bubble" cx="35" cy="14" r="1.6" />
+                  </g>
                 </g>
-                <path d="M27 10C25 60 27 92 40 100C53 92 55 60 53 10ZM40 100V166M24 168H56" /></svg
+                <path class="wine-glass__shine" d="M29.7 23C28.9 44.6 29.5 61.3 31.7 78.1" />
+                <ellipse cx="40" cy="8" rx="12" ry="3" />
+                <path d="M28 8C25 50 27 90 40 104C53 90 55 50 52 8M40 104V138" />
+                <ellipse cx="40" cy="140" rx="18" ry="3.5" /></svg
               ><span class="wine-glass__name">Champagne Suite</span></label
             ><label class="wine-glass wine-glass--merlot"
               ><input class="wine-glass__input" type="radio" name="room" value="merlot-suite" /><svg
                 class="wine-glass__drawing"
-                viewBox="0 0 80 176"
+                viewBox="0 0 80 146"
                 aria-hidden="true"
               >
-                <clipPath id="bowl-shape">
-                  <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20Z" />
+                <clipPath id="merlot-bowl">
+                  <path d="M21 12C10 54 14 100 40 103C66 100 70 54 59 12Z" />
                 </clipPath>
-                <g clip-path="url(#bowl-shape)">
-                  <rect class="wine-glass__wine" width="80" height="110" />
+                <g clip-path="url(#merlot-bowl)">
+                  <g class="wine-glass__wine">
+                    <rect x="-20" width="120" height="120" />
+                    <rect x="15.3" width="49.5" height="120" fill="url(#wine-depth)" />
+                    <ellipse class="wine-glass__surface" cx="40" rx="24.6" ry="4" />
+                  </g>
                 </g>
-                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+                <path class="wine-glass__shine" d="M22.2 27.2C19.8 49.6 20.2 66.8 23.6 83.5" />
+                <ellipse cx="40" cy="12" rx="19" ry="3" />
+                <path d="M21 12C10 54 14 100 40 103C66 100 70 54 59 12M40 103V138" />
+                <ellipse cx="40" cy="140" rx="18" ry="3.5" /></svg
               ><span class="wine-glass__name">Merlot Suite</span></label
             ><label class="wine-glass wine-glass--pinot"
               ><input class="wine-glass__input" type="radio" name="room" value="pinot-suite" /><svg
                 class="wine-glass__drawing"
-                viewBox="0 0 80 176"
+                viewBox="0 0 80 146"
                 aria-hidden="true"
               >
-                <g clip-path="url(#bowl-shape)">
-                  <rect class="wine-glass__wine" width="80" height="110" />
+                <clipPath id="pinot-bowl">
+                  <path d="M25 24C0 62 8 103 40 104C72 103 80 62 55 24Z" />
+                </clipPath>
+                <g clip-path="url(#pinot-bowl)">
+                  <g class="wine-glass__wine">
+                    <rect x="-20" width="120" height="120" />
+                    <rect x="10.3" width="59.5" height="120" fill="url(#wine-depth)" />
+                    <ellipse class="wine-glass__surface" cx="40" rx="26.5" ry="4" />
+                  </g>
                 </g>
-                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+                <path class="wine-glass__shine" d="M21.9 37.7C16.4 57.8 15.9 73.2 19.5 87.9" />
+                <ellipse cx="40" cy="24" rx="15" ry="3" />
+                <path d="M25 24C0 62 8 103 40 104C72 103 80 62 55 24M40 104V138" />
+                <ellipse cx="40" cy="140" rx="18" ry="3.5" /></svg
               ><span class="wine-glass__name">Pinot Suite</span></label
             ><label class="wine-glass wine-glass--malbec"
               ><input class="wine-glass__input" type="radio" name="room" value="malbec-room" /><svg
                 class="wine-glass__drawing"
-                viewBox="0 0 80 176"
+                viewBox="0 0 80 146"
                 aria-hidden="true"
               >
-                <g clip-path="url(#bowl-shape)">
-                  <rect class="wine-glass__wine" width="80" height="110" />
+                <clipPath id="malbec-bowl">
+                  <path d="M21 20C8 62 15 103 40 104C65 103 72 62 59 20Z" />
+                </clipPath>
+                <g clip-path="url(#malbec-bowl)">
+                  <g class="wine-glass__wine">
+                    <rect x="-20" width="120" height="120" />
+                    <rect x="14.6" width="50.8" height="120" fill="url(#wine-depth)" />
+                    <ellipse class="wine-glass__surface" cx="40" rx="24.8" ry="4" />
+                  </g>
                 </g>
-                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+                <path class="wine-glass__shine" d="M21.7 35C19.2 56.5 19.8 72.5 23.5 87.7" />
+                <ellipse cx="40" cy="20" rx="19" ry="3" />
+                <path d="M21 20C8 62 15 103 40 104C65 103 72 62 59 20M40 104V138" />
+                <ellipse cx="40" cy="140" rx="18" ry="3.5" /></svg
               ><span class="wine-glass__name">Malbec Room</span></label
             ><label class="wine-glass wine-glass--zinfandel"
               ><input
@@ -174,11 +218,21 @@
                 type="radio"
                 name="room"
                 value="zinfandel-room"
-              /><svg class="wine-glass__drawing" viewBox="0 0 80 176" aria-hidden="true">
-                <g clip-path="url(#bowl-shape)">
-                  <rect class="wine-glass__wine" width="80" height="110" />
+              /><svg class="wine-glass__drawing" viewBox="0 0 80 146" aria-hidden="true">
+                <clipPath id="zinfandel-bowl">
+                  <path d="M25 30C14 64 18 103 40 104C62 103 66 64 55 30Z" />
+                </clipPath>
+                <g clip-path="url(#zinfandel-bowl)">
+                  <g class="wine-glass__wine">
+                    <rect x="-20" width="120" height="120" />
+                    <rect x="19.1" width="41.8" height="120" fill="url(#wine-depth)" />
+                    <ellipse class="wine-glass__surface" cx="40" rx="19.4" ry="4" />
+                  </g>
                 </g>
-                <path d="M20 20C8 64 16 102 40 104C64 102 72 64 60 20ZM40 104V166M20 168H60" /></svg
+                <path class="wine-glass__shine" d="M25.4 42.4C22.9 60.8 23.1 75 26 88.8" />
+                <ellipse cx="40" cy="30" rx="15" ry="3" />
+                <path d="M25 30C14 64 18 103 40 104C62 103 66 64 55 30M40 104V138" />
+                <ellipse cx="40" cy="140" rx="18" ry="3.5" /></svg
               ><span class="wine-glass__name">Zinfandel Room</span></label
             >
           </div>
@@ -281,10 +335,10 @@
         <img
           class="section__image"
           src="images/dining-room-800.webp"
-          srcset="images/dining-room-800.webp 800w, images/dining-room-1125.webp 1125w"
+          srcset="images/dining-room-800.webp 800w, images/dining-room-1012.webp 1012w"
           sizes="(width >= 48rem) 55vw, 92vw"
-          width="1125"
-          height="828"
+          width="1012"
+          height="759"
           alt="Round tables with white cloths and place settings beside a stone fireplace"
           loading="lazy"
         />
