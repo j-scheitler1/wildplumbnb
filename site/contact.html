@@ -23,8 +23,8 @@
     <meta property="og:image" content="https://www.thewildplumbnb.org/images/share.jpg" />
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/base.css" />
-    <link rel="stylesheet" href="css/components/captioned-photo.css" />
     <link rel="stylesheet" href="css/components/contact-details.css" />
+    <link rel="stylesheet" href="css/components/location-map.css" />
     <link rel="stylesheet" href="css/components/phone-number.css" />
     <link rel="stylesheet" href="css/components/site-footer.css" />
     <link rel="stylesheet" href="css/components/site-header.css" />
@@ -61,6 +61,7 @@
         <section class="contact-details__item">
           <h2 class="contact-details__heading">Find us</h2>
           <address>30429 257 Ave<br />Platte Center, NE 68653</address>
+          <p>Turn in between the white signs.</p>
           <a
             class="text-link"
             href="https://www.google.com/maps/search/?api=1&amp;query=30429+257+Ave%2C+Platte+Center%2C+NE+68653"
@@ -68,21 +69,12 @@
           >
         </section>
       </div>
-      <section class="captioned-photo captioned-photo--sky">
-        <img
-          class="captioned-photo__image"
-          src="images/driveway-800.webp"
-          srcset="images/driveway-800.webp 800w, images/driveway-2048.webp 2048w"
-          sizes="(width >= 64rem) 100vw, max(100vw, 51rem)"
-          width="2048"
-          height="865"
-          alt="A gravel drive running between two white Wild Plum signs, past fields of corn and soybeans, to the house"
-          loading="lazy"
-        />
-        <div class="captioned-photo__text">
-          <h2 class="captioned-photo__sign">Turn in between the white signs</h2>
-        </div>
-      </section>
+      <iframe
+        class="location-map"
+        src="https://www.google.com/maps?q=30429+257+Ave,+Platte+Center,+NE+68653&amp;z=11&amp;output=embed"
+        title="Google map showing The Wild Plum, off Highway 81 north of Columbus"
+        loading="lazy"
+      ></iframe>
     </main>
     <footer class="site-footer">
       <img
