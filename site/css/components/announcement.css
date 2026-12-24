@@ -1,0 +1,14 @@
+.announcement {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  padding: var(--space-7) var(--gutter);
+  background: var(--color-surface-plum);
+  color: var(--color-text-inverse);
+  text-align: center;
+}
+
+.announcement__text {
+  max-width: 40rem;
+  font-size: var(--text-lg);
+}
