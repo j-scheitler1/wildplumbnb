@@ -1,0 +1,14 @@
+{
+  "root": true,
+  "extends": ["html-validate:recommended", "html-validate:document", "html-validate:prettier"],
+  "rules": {
+    "no-inline-style": "error",
+    "tel-non-breaking": "off",
+    "require-sri": [
+      "error",
+      {
+        "target": "crossorigin"
+      }
+    ]
+  }
+}

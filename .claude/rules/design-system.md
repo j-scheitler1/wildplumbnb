@@ -1,0 +1,30 @@
+---
+paths:
+  - 'site/**/*.{html,css,js}'
+---
+
+# UI and design system rules
+
+## 1. Design tokens and visuals
+
+- **Source of truth:** Pull all colors, spacing and typography from `site/css/tokens.css`. Never hardcode raw hex values or arbitrary pixel values in components.
+- **Color hierarchy:** Follow a restrained palette: dominant neutral surfaces, secondary muted borders and text, and a single sharp accent reserved strictly for primary actions and active states.
+- **Typography:** Use [Display Font] for headings and [Body Font] for UI text. Maintain clear hierarchy with distinct weight and size jumps rather than relying on extra borders or boxes.
+  - **UNDECIDED:** Joshy hasn't chosen either font. Don't treat a font as final until they do. Set both through `--font-display` and `--font-body`, then replace the placeholders here.
+- **Spacing and radius:** Enforce a strict 4px/8px spacing grid (`4, 8, 12, 16, 24, 32, 48px`). Keep border radii consistent: `6px` inputs, `12px` cards, `full` for pills.
+
+## 2. Components and architecture
+
+- **Reuse before creating:** Always check and use the existing components in `site/css/components/` (such as button, dialog and input) before building custom markup. Flag missing components instead of inventing duplicates.
+- **Scope discipline:** Only modify files and UI sections explicitly requested. Do not "improve" surrounding layouts, navigation or styling unless asked.
+
+## 3. States, responsiveness and accessibility
+
+- **Required states:** Every view or interactive control must include explicit `default`, `hover`, `focus-visible`, `disabled`, `loading` and `empty/error` states.
+- **Mobile-first reflow:** Support viewports from `320px`/`390px` mobile up to `1440px` desktop with zero horizontal overflow. Keep touch targets at least `44x44px`.
+- **Accessibility:** Enforce WCAG AA contrast ratios, semantic HTML landmarks, associated form labels and full keyboard navigation.
+
+## 4. Anti-slop and restraint: what not to do
+
+- **Avoid AI clichés:** Never use generic unprompted purple-to-blue gradients, gratuitous drop shadows, or decorative cards where clean typography and whitespace work better.
+- **UI copy:** Keep labels concise and action-oriented, such as "Save changes" instead of "Submit".

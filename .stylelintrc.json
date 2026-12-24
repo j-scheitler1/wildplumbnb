@@ -1,0 +1,36 @@
+{
+  "extends": ["stylelint-config-standard"],
+  "rules": {
+    "color-named": "never",
+    "color-no-hex": true,
+    "declaration-no-important": true,
+    "function-disallowed-list": ["rgb", "rgba", "hsl", "hsla", "oklch"],
+    "max-nesting-depth": 1,
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "Name classes block, block__element or block--modifier in lowercase"
+      }
+    ],
+    "selector-max-id": 0,
+    "declaration-property-value-disallowed-list": [
+      {
+        "/^(margin|padding|gap|row-gap|column-gap|font-size|border-radius)/": [
+          "/\\d(px|rem|em)\\b/"
+        ]
+      },
+      {
+        "message": "Use a token from site/css/tokens.css"
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": ["site/css/tokens.css"],
+      "rules": {
+        "color-no-hex": null,
+        "function-disallowed-list": null
+      }
+    }
+  ]
+}
