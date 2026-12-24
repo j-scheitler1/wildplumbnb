@@ -51,31 +51,3 @@
     );
   }
 }
-
-/* Narrow screens can't fit both signs, so they keep the left one in view. */
-.captioned-photo--sky .captioned-photo__image {
-  height: 40rem;
-  object-position: left bottom;
-
-  @media (width >= 64rem) {
-    height: auto;
-    aspect-ratio: auto;
-    max-height: none;
-  }
-}
-
-.captioned-photo--sky .captioned-photo__text {
-  align-content: start;
-  padding-block: var(--space-6);
-  background: none;
-  color: var(--color-text);
-
-  --accent-color: var(--color-accent);
-  --accent-text: var(--color-accent-text);
-
-  @media (width >= 64rem) {
-    grid-template-columns: 1fr;
-    justify-items: center;
-    text-align: center;
-  }
-}
