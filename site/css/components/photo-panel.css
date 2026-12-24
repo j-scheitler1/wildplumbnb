@@ -1,4 +1,4 @@
-.celebrate {
+.photo-panel {
   display: grid;
   margin-block: var(--space-7);
   background: var(--color-surface-plum);
@@ -11,14 +11,14 @@
   }
 }
 
-.celebrate__image {
+.photo-panel__image {
   width: 100%;
   height: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-.celebrate__text {
+.photo-panel__text {
   display: grid;
   gap: var(--space-6);
   align-content: center;
@@ -29,13 +29,13 @@
   }
 }
 
-.celebrate__event {
+.photo-panel__topic {
   display: grid;
   gap: var(--space-3);
   justify-items: start;
 }
 
-.celebrate__event + .celebrate__event {
+.photo-panel__topic + .photo-panel__topic {
   padding-top: var(--space-6);
   border-top: 1px solid var(--color-rule);
 }
