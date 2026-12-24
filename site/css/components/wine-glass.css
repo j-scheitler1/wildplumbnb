@@ -3,12 +3,18 @@
 
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-2);
   justify-items: center;
-  padding-block: var(--space-3);
+  padding-block: var(--space-2);
   border-bottom: 2px solid transparent;
   color: var(--color-text-muted);
+
+  @media (width >= 48rem) {
+    grid-template-columns: auto 1fr;
+    gap: var(--space-4);
+    place-items: center start;
+    padding-right: var(--space-4);
+    border-bottom: 1px solid var(--color-rule);
+  }
 
   &:hover {
     --wine-level: 34%;
@@ -21,7 +27,6 @@
 
     border-color: currentcolor;
     color: var(--color-text);
-    font-weight: 700;
   }
 
   &:has(:focus-visible) {
@@ -47,6 +52,12 @@
   stroke: currentcolor;
   stroke-width: 2;
   stroke-linecap: round;
+
+  /* Sized by the window so all five glasses and the photo fit on screen together. */
+  @media (width >= 48rem) {
+    width: auto;
+    height: clamp(3.5rem, 11svh, 6.5rem);
+  }
 }
 
 .wine-glass__wine {
@@ -60,14 +71,16 @@
 }
 
 .wine-glass__name {
-  font-size: var(--text-sm);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  white-space: nowrap;
 
   @media (width < 48rem) {
     position: absolute;
     overflow: hidden;
     width: 1px;
     height: 1px;
-    white-space: nowrap;
   }
 }
 
