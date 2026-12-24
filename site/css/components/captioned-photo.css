@@ -68,14 +68,17 @@
   align-content: start;
   padding-block: var(--space-6);
   background: none;
-  color: var(--color-text);
-
-  --accent-color: var(--color-accent);
-  --accent-text: var(--color-accent-text);
 
   @media (width >= 64rem) {
     grid-template-columns: 1fr;
     justify-items: center;
     text-align: center;
   }
+}
+
+.captioned-photo__sign {
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-card);
+  background: var(--color-surface-plum);
+  text-align: center;
 }
