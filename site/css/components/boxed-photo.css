@@ -2,12 +2,6 @@
   display: grid;
 }
 
-.boxed-photo + .boxed-photo {
-  @media (width >= 64rem) {
-    margin-top: var(--space-7);
-  }
-}
-
 .boxed-photo__image {
   width: 100%;
   aspect-ratio: 4 / 3;
