@@ -25,9 +25,15 @@
   gap: var(--space-4);
   align-content: end;
   justify-items: start;
-  padding: var(--space-7) var(--gutter);
+  padding: var(--space-7) var(--gutter) var(--panel-end);
   font-size: var(--text-lg);
-  background: linear-gradient(to top, var(--color-shade) 26rem, transparent 40rem);
+  background: linear-gradient(
+    to top,
+    var(--color-shade) calc(var(--panel-end) + 23rem),
+    transparent calc(var(--panel-end) + 37rem)
+  );
+
+  --panel-end: var(--space-7);
 
   @media (width >= 64rem) {
     align-content: center;

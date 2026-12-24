@@ -1,0 +1,84 @@
+/* Without scripting, or on a short screen, the second text sits below the photo. */
+.hero-story .hero {
+  grid-template-rows: minmax(calc(100svh - var(--size-header)), auto) auto;
+}
+
+.hero-story__next {
+  grid-area: 2 / 1;
+  background: var(--color-surface-plum);
+}
+
+@media (scripting: enabled) and (height >= 42rem),
+  (scripting: enabled) and (width >= 48rem) and (height >= 34rem) {
+  .hero-story {
+    height: calc(200svh - var(--size-header));
+  }
+
+  .hero-story .hero {
+    position: sticky;
+    top: 0;
+    grid-template-rows: 100%;
+    height: 100lvh;
+
+    @media (width >= 48rem) {
+      top: var(--size-header);
+      height: calc(100svh - var(--size-header));
+    }
+  }
+
+  /* The header scrolls away on phones, so the photo is taller than the first screen. */
+  .hero-story .hero__panel {
+    --panel-end: calc(var(--space-7) + var(--size-header) + 100lvh - 100svh);
+
+    @media (width >= 48rem) {
+      --panel-end: var(--space-7);
+    }
+  }
+
+  .hero-story .hero-story__next {
+    grid-area: 1 / 1;
+    background: none;
+    pointer-events: none;
+  }
+
+  .hero-story__next > * {
+    opacity: 0;
+    translate: 0 var(--space-6);
+  }
+
+  .hero-story--swapped:not(:focus-within) .hero__panel > * {
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-6));
+    pointer-events: none;
+  }
+
+  .hero-story--swapped:not(:focus-within) .hero-story__next > * {
+    opacity: 1;
+    translate: none;
+  }
+
+  /* The old text leaves before the new text arrives, so they never overlap. */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-story .hero__panel {
+      --swap-duration: 600ms;
+      --swap-delay: 250ms;
+    }
+
+    .hero-story .hero-story__next,
+    .hero-story--swapped .hero__panel {
+      --swap-duration: 300ms;
+      --swap-delay: 0ms;
+    }
+
+    .hero-story--swapped .hero-story__next {
+      --swap-duration: 600ms;
+      --swap-delay: 250ms;
+    }
+
+    .hero-story .hero__panel > * {
+      transition:
+        opacity var(--swap-duration) ease var(--swap-delay),
+        translate var(--swap-duration) ease var(--swap-delay);
+    }
+  }
+}

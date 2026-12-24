@@ -24,12 +24,14 @@
     <link rel="stylesheet" href="css/components/button.css" />
     <link rel="stylesheet" href="css/components/button-group.css" />
     <link rel="stylesheet" href="css/components/hero.css" />
+    <link rel="stylesheet" href="css/components/hero-story.css" />
     <link rel="stylesheet" href="css/components/room-index.css" />
     <link rel="stylesheet" href="css/components/section.css" />
     <link rel="stylesheet" href="css/components/site-footer.css" />
     <link rel="stylesheet" href="css/components/site-header.css" />
     <link rel="stylesheet" href="css/components/skip-link.css" />
     <link rel="stylesheet" href="css/components/text-link.css" />
+    <script type="module" src="js/hero-story.js"></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -76,42 +78,30 @@
       <a class="button" href="contact.html">Check dates</a>
     </header>
     <main id="main">
-      <div class="hero">
-        <img
-          class="hero__image"
-          src="images/gazebo-800.webp"
-          srcset="images/gazebo-800.webp 800w, images/gazebo-2048.webp 2048w"
-          sizes="100vw"
-          width="2048"
-          height="1536"
-          alt="The round wooden gazebo at sunset, with pink flowers beside the path and open fields beyond"
-          fetchpriority="high"
-        />
-        <div class="hero__panel">
-          <h1>A country bed and breakfast near Columbus, Nebraska</h1>
-          <p>
-            Five rooms named for wines, a gourmet breakfast, and a firepit that looks out over the
-            fields.
-          </p>
-          <div class="button-group">
-            <a class="button" href="contact.html">Check dates</a
-            ><a class="button button--secondary" href="rooms.html">See the rooms</a>
+      <div class="hero-story" data-hero-story>
+        <div class="hero" data-hero>
+          <img
+            class="hero__image"
+            src="images/gazebo-800.webp"
+            srcset="images/gazebo-800.webp 800w, images/gazebo-2048.webp 2048w"
+            sizes="100vw"
+            width="2048"
+            height="1536"
+            alt="The round wooden gazebo at sunset, with pink flowers beside the path and open fields beyond"
+            fetchpriority="high"
+          />
+          <div class="hero__panel">
+            <h1>A country bed and breakfast near Columbus, Nebraska</h1>
+            <p>
+              Five rooms named for wines, a gourmet breakfast, and a firepit that looks out over the
+              fields.
+            </p>
+            <div class="button-group">
+              <a class="button" href="contact.html">Check dates</a
+              ><a class="button button--secondary" href="rooms.html">See the rooms</a>
+            </div>
           </div>
-        </div>
-      </div>
-      <section class="boxed-photo boxed-photo--mirrored">
-        <img
-          class="boxed-photo__image"
-          src="images/firepit-night-800.webp"
-          srcset="images/firepit-night-800.webp 800w, images/firepit-night-1600.webp 1600w"
-          sizes="100vw"
-          width="1600"
-          height="1200"
-          alt="The firepit lit by string lights and a tall flame under a deep blue night sky"
-          loading="lazy"
-        />
-        <div class="boxed-photo__boxes">
-          <div class="boxed-photo__box">
+          <div class="hero__panel hero-story__next">
             <h2>A family-run house in the country</h2>
             <p>
               You’ll find us among the fields off Highway&nbsp;81, north of Columbus. Every stay
@@ -120,7 +110,7 @@
             </p>
           </div>
         </div>
-      </section>
+      </div>
       <section class="section">
         <div class="section__intro"><h2>Five rooms, named for wines</h2></div>
         <ul class="room-index">

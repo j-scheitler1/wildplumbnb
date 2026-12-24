@@ -46,10 +46,6 @@
   }
 }
 
-.boxed-photo--mirrored .boxed-photo__image {
-  scale: -1 1;
-}
-
 .boxed-photo__box {
   display: grid;
   gap: var(--space-4);
