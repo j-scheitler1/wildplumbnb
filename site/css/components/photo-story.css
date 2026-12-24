@@ -9,6 +9,7 @@
     grid-template-columns: 4fr 8fr;
     grid-template-rows: repeat(4, auto);
     row-gap: 20svh;
+    padding-top: var(--space-6);
   }
 }
 
@@ -39,6 +40,13 @@
     scroll-margin-top: var(--space-6);
     grid-column: 1;
     min-height: var(--photo-height);
+  }
+}
+
+/* Sized so the longest room name fits the narrow column on one line. */
+.photo-story__title {
+  @media (width >= 64rem) {
+    font-size: var(--text-2xl-beside-photo);
   }
 }
 

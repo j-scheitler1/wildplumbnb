@@ -40,3 +40,14 @@
     );
   }
 }
+
+.captioned-photo--right .captioned-photo__text {
+  @media (width >= 64rem) {
+    justify-content: end;
+    background: linear-gradient(
+      to left,
+      var(--color-shade) calc(var(--gutter) + 28rem),
+      transparent calc(var(--gutter) + 52rem)
+    );
+  }
+}

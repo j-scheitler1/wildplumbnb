@@ -1,0 +1,9 @@
+/* Heard by screen readers and read by search engines, but not shown. */
+.visually-hidden {
+  position: absolute;
+  overflow: hidden;
+  width: 1px;
+  height: 1px;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
