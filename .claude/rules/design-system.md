@@ -11,7 +11,7 @@ paths:
 - **Color hierarchy:** Few colors, used calmly, so the photos carry the color.
   - Warm white is the background of every page. Don't stripe sections with alternating backgrounds.
   - Plum fills the header, page tops, footer and the text boxes on large photos.
-  - Gold is the single sharp accent, reserved strictly for primary actions and active states.
+  - The accent is blush on plum and plum on warm white, reserved strictly for primary actions, active states and focus rings. No yellow or gold.
   - Wine colors appear only as the wine in the room picker's glasses.
 - **Typography:** Use Cormorant Garamond for headings and Mulish for body and UI text, through `--font-display` and `--font-body`. Maintain clear hierarchy with distinct weight and size jumps rather than relying on extra borders or boxes.
   - Cormorant Garamond has thin strokes. Use it only at `24px` and larger, in weight 600 or heavier. Set smaller headings in Mulish.
@@ -32,6 +32,6 @@ paths:
 
 - **Avoid AI clichés:** Never use generic unprompted purple-to-blue gradients, gratuitous drop shadows, or decorative cards where clean typography and whitespace work better.
 - **Avoid templated layouts:** Don't stack rows that alternate photo left, photo right, or put sections in colored boxes. Vary the size of photos and leave space around text.
-- **Text on photos:** Keep photos the full width of the window. Page banners set text straight on the photo over the plum shade (`--color-shade`). The home banner holds still for one screen of scrolling while its text fades to the introduction. Every other large photo uses solid plum boxes, or a plum banner along its bottom edge, placed clear of what the photo shows. Large photos meet the sections above and below with no gap.
+- **Text on photos:** Keep banner and scenery photos the full width of the window. Room photos stay within the page width. Page banners set text straight on the photo over the plum shade (`--color-shade`). The home banner holds still for one screen of scrolling while its text fades to the introduction. Every other large photo uses solid plum boxes, or a plum banner along its bottom edge, placed clear of what the photo shows. Large photos meet the sections above and below with no gap.
 - **Plain wording:** Name things as the family would, such as "The ceremony". Skip slogans, and say only what is true of this place.
 - **UI copy:** Keep labels concise and action-oriented, such as "Save changes" instead of "Submit".

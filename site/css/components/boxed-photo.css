@@ -56,18 +56,29 @@
   background: var(--color-surface-plum);
   color: var(--color-text-inverse);
 
-  --focus-color: var(--color-focus-inverse);
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 }
 
+.boxed-photo--banner .boxed-photo__image {
+  aspect-ratio: 2 / 1;
+  object-position: bottom;
+}
+
+/* The overlap covers the gravel and stops just below the signs, at any width. */
 .boxed-photo--banner .boxed-photo__boxes {
+  --gravel-height: 7.8vw;
+
   grid-area: auto;
   grid-auto-columns: 1fr;
-  margin: 0;
+  min-height: var(--gravel-height);
+  margin: calc(-1 * var(--gravel-height)) 0 0;
 }
 
 .boxed-photo--banner .boxed-photo__box {
+  align-content: center;
   max-width: none;
-  padding-inline: var(--gutter);
+  padding: var(--space-5) var(--gutter);
 
   @media (width >= 80rem) {
     grid-template-columns: 1fr auto auto;

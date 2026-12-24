@@ -1,23 +1,15 @@
 .room-picker {
-  display: grid;
-
-  @media (width >= 64rem) {
-    grid-template-columns: 7fr 5fr;
-    align-items: center;
-  }
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 var(--space-4) var(--space-7);
 }
 
 .room-picker__choice {
   width: 100%;
-  max-width: 44rem;
-  margin: 0 auto;
-  padding: 0 var(--space-4) var(--space-7);
+  margin: 0;
+  padding: 0 0 var(--space-6);
   border: 0;
   text-align: center;
-
-  @media (width >= 64rem) {
-    order: 1;
-  }
 }
 
 .room-picker__title {
@@ -61,8 +53,12 @@
 .room-picker__image {
   grid-area: 1 / 1;
   width: 100%;
-  aspect-ratio: 5 / 4;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
+}
+
+.room-picker__image--high {
+  object-position: 50% 25%;
 }
 
 .room-picker__link {
@@ -75,5 +71,6 @@
   font-size: var(--text-xl);
   font-weight: 600;
 
-  --focus-color: var(--color-focus-inverse);
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 }

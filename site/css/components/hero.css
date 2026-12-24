@@ -4,7 +4,8 @@
   background: var(--color-surface-plum-deep);
   color: var(--color-text-inverse);
 
-  --focus-color: var(--color-focus-inverse);
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 }
 
 /* No height of its own, so the photo fills the banner instead of stretching it. */

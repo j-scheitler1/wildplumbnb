@@ -8,7 +8,8 @@
   background: var(--color-surface-plum-deep);
   color: var(--color-text-inverse);
 
-  --focus-color: var(--color-focus-inverse);
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 
   @media (width >= 48rem) {
     position: sticky;
@@ -58,6 +59,6 @@
   }
 
   &[aria-current='page'] {
-    border-bottom-color: var(--color-accent);
+    border-bottom-color: var(--accent-color);
   }
 }

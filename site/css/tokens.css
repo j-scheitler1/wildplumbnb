@@ -12,11 +12,10 @@
   --color-text-muted: #665a6a;
   --color-text-inverse: #fff;
   --color-rule: color-mix(in srgb, currentcolor 25%, transparent);
-  --color-accent: #f2b73f;
-  --color-accent-hover: #ffd06b;
-  --color-accent-text: #2b1a31;
-  --color-focus: #4d2b57;
-  --color-focus-inverse: #ffd06b;
+  --color-accent: #4d2b57;
+  --color-accent-text: #fff;
+  --color-accent-inverse: #f3d5d8;
+  --color-accent-inverse-text: #2b1a31;
   --font-display: 'Cormorant Garamond', georgia, serif;
   --font-body: mulish, system-ui, sans-serif;
   --text-sm: 0.9375rem;

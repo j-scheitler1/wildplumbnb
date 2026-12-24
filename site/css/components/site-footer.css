@@ -5,7 +5,8 @@
   background: var(--color-surface-plum-deep);
   color: var(--color-text-inverse);
 
-  --focus-color: var(--color-focus-inverse);
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 
   @media (width >= 48rem) {
     grid-template-columns: 2fr 2fr 1fr 1fr;

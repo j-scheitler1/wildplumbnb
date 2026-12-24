@@ -91,6 +91,6 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--focus-color, var(--color-focus));
+  outline: 3px solid var(--accent-color, var(--color-accent));
   outline-offset: 3px;
 }
