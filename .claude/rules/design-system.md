@@ -32,6 +32,6 @@ paths:
 
 - **Avoid AI clichés:** Never use generic unprompted purple-to-blue gradients, gratuitous drop shadows, or decorative cards where clean typography and whitespace work better.
 - **Avoid templated layouts:** Don't stack rows that alternate photo left, photo right, or put sections in colored boxes. Vary the size of photos and leave space around text.
-- **Text on photos:** Keep banner and scenery photos the full width of the window. Room photos stay within the page width. Page banners and the driveway photo set text straight on the photo over the plum shade (`--color-shade`). The home banner holds still for one screen of scrolling while its text fades to the introduction. Every other large photo uses solid plum boxes, placed clear of what the photo shows. Large photos meet the sections above and below with no gap.
+- **Text on photos:** Keep banner and scenery photos the full width of the window. Room photos stay within the page width. Page banners set text straight on the photo over the plum shade (`--color-shade`). The driveway photo sets dark text in its open sky. The home banner holds still for one screen of scrolling while its text fades to the introduction. Every other large photo uses solid plum boxes, placed clear of what the photo shows. Large photos meet the sections above and below with no gap.
 - **Plain wording:** Name things as the family would, such as "The ceremony". Skip slogans, and say only what is true of this place.
 - **UI copy:** Keep labels concise and action-oriented, such as "Save changes" instead of "Submit".

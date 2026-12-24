@@ -61,33 +61,36 @@
 }
 
 /* Narrow screens can't fit both signs, so they keep the left one in view. */
-.boxed-photo--banner .boxed-photo__image {
+.boxed-photo--sky .boxed-photo__image {
   grid-area: 1 / 1;
   height: 40rem;
   aspect-ratio: auto;
   object-position: left bottom;
 
   @media (width >= 64rem) {
-    height: 100%;
-    aspect-ratio: 2 / 1;
+    height: auto;
+    max-height: none;
   }
 }
 
-.boxed-photo--banner .boxed-photo__boxes {
+.boxed-photo--sky .boxed-photo__boxes {
   grid-area: 1 / 1;
   grid-auto-columns: 1fr;
-  align-self: end;
+  align-self: start;
   margin: 0;
 }
 
-.boxed-photo--banner .boxed-photo__box {
+.boxed-photo--sky .boxed-photo__box {
   max-width: none;
-  padding: var(--space-7) var(--gutter) var(--space-5);
-  background: linear-gradient(to top, var(--color-shade) calc(100% - var(--space-7)), transparent);
+  padding: var(--space-6) var(--gutter);
+  background: none;
+  color: var(--color-text);
+
+  --accent-color: var(--color-accent);
+  --accent-text: var(--color-accent-text);
 
   @media (width >= 64rem) {
-    grid-template-columns: 1fr auto auto;
-    column-gap: var(--space-6);
-    align-items: center;
+    justify-items: center;
+    text-align: center;
   }
 }
