@@ -9,9 +9,9 @@ const LINE_HEIGHT = 40;
 
 function findStops(story) {
   const topOf = (element) => element.getBoundingClientRect().top + window.scrollY;
-  const pinnedTop = parseFloat(getComputedStyle(story.querySelector('img')).top);
   const headerHeight = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
-  const parts = [...story.querySelectorAll('[data-event-story-text]')];
+  const parts = [...story.querySelectorAll('[data-photo-story-text]')];
+  const pinnedTop = parseFloat(getComputedStyle(parts[0].previousElementSibling).top);
 
   return [
     0,
@@ -86,5 +86,5 @@ function snapBetweenParts(story) {
   window.addEventListener('wheel', handleWheel, { passive: false });
 }
 
-const story = document.querySelector('[data-event-story]');
+const story = document.querySelector('[data-photo-story]');
 if (story) snapBetweenParts(story);
