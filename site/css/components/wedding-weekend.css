@@ -7,7 +7,7 @@
 
   @media (width >= 64rem) {
     grid-template-columns: 4fr 8fr;
-    grid-template-rows: repeat(3, auto);
+    grid-template-rows: repeat(4, auto);
     row-gap: 20svh;
   }
 }
@@ -63,6 +63,12 @@
 .wedding-weekend__part:nth-child(3) .wedding-weekend__image {
   @media (width >= 64rem) {
     grid-row: 3 / -1;
+  }
+}
+
+.wedding-weekend__part:nth-child(4) .wedding-weekend__image {
+  @media (width >= 64rem) {
+    grid-row: 4 / -1;
   }
 }
 
