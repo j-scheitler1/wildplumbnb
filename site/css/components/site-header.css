@@ -3,9 +3,13 @@
   grid-template-columns: 1fr auto;
   gap: var(--space-2) var(--space-4);
   align-items: center;
+  min-height: var(--size-header);
   padding: var(--space-3) var(--gutter);
-  border-bottom: 1px solid var(--color-border);
-  background: var(--color-surface);
+  background: var(--color-surface-plum-deep);
+  color: var(--color-text-inverse);
+
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
 
   @media (width >= 48rem) {
     position: sticky;
@@ -51,11 +55,10 @@
   text-decoration: none;
 
   &:hover {
-    border-bottom-color: var(--color-border-strong);
+    border-bottom-color: currentcolor;
   }
 
   &[aria-current='page'] {
-    border-bottom-color: var(--color-accent);
-    color: var(--color-accent);
+    border-bottom-color: var(--accent-color);
   }
 }

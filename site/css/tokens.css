@@ -1,16 +1,21 @@
 :root {
-  --color-surface: #fff;
-  --color-surface-muted: #f4f2f4;
-  --color-surface-strong: #2b1a31;
-  --color-text: #2a222d;
-  --color-text-muted: #645b67;
+  --color-surface: #f8f5f1;
+  --color-surface-plum: #4d2b57;
+  --color-surface-plum-deep: #371d40;
+  --color-shade: rgb(55 29 64 / 64%);
+  --color-wine-champagne: #e8cd86;
+  --color-wine-merlot: #6e1f33;
+  --color-wine-pinot: #93405a;
+  --color-wine-malbec: #46213f;
+  --color-wine-zinfandel: #a8394a;
+  --color-text: #2b1a31;
+  --color-text-muted: #665a6a;
   --color-text-inverse: #fff;
-  --color-text-inverse-muted: #d9cfdb;
-  --color-border: #d9d3da;
-  --color-border-strong: #857a88;
-  --color-accent: #6f2a78;
-  --color-accent-hover: #541d5c;
+  --color-rule: color-mix(in srgb, currentcolor 25%, transparent);
+  --color-accent: #4d2b57;
   --color-accent-text: #fff;
+  --color-accent-inverse: #fff;
+  --color-accent-inverse-text: #2b1a31;
   --font-display: 'Cormorant Garamond', georgia, serif;
   --font-body: mulish, system-ui, sans-serif;
   --text-sm: 0.9375rem;
@@ -19,6 +24,7 @@
   --text-xl: 1.75rem;
   --text-2xl: clamp(2.125rem, 1.75rem + 1.6vw, 3rem);
   --text-3xl: clamp(2.5rem, 1.9rem + 2.6vw, 4rem);
+  --text-4xl: clamp(2.5rem, 0.5rem + 9vw, 8rem);
   --leading-tight: 1.08;
   --leading-body: 1.6;
   --space-1: 0.25rem;
@@ -32,9 +38,15 @@
   --radius-card: 0.75rem;
   --radius-full: 999px;
   --size-touch: 2.75rem;
-  --size-header: 5.5rem;
+  --size-header: 8.125rem;
   --width-page: 76rem;
   --width-text: 36rem;
   --width-logo: 9.5rem;
   --gutter: max(var(--space-4), 4vw, (100vw - var(--width-page)) / 2);
+}
+
+@media (width >= 48rem) {
+  :root {
+    --size-header: 5rem;
+  }
 }

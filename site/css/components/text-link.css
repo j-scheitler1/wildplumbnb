@@ -3,8 +3,4 @@
   align-items: center;
   min-height: var(--size-touch);
   font-weight: 700;
-
-  &:hover {
-    color: var(--color-accent);
-  }
 }

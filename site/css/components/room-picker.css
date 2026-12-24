@@ -1,0 +1,93 @@
+.room-picker {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-7) var(--gutter);
+
+  @media (width >= 48rem) {
+    grid-template-columns: auto 1fr;
+  }
+
+  @media (width >= 64rem) {
+    gap: var(--space-7);
+  }
+}
+
+.room-picker__choice {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.room-picker__title {
+  padding: 0;
+}
+
+.room-picker__glasses {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-1);
+  padding-top: var(--space-4);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+.room-picker__rooms {
+  display: grid;
+}
+
+.room-picker__room {
+  grid-area: 1 / 1;
+  display: grid;
+  visibility: hidden;
+  opacity: 0;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transition:
+      opacity 500ms ease,
+      visibility 500ms;
+  }
+}
+
+.room-picker:has(.wine-glass:nth-of-type(1) :checked) .room-picker__room:nth-child(1),
+.room-picker:has(.wine-glass:nth-of-type(2) :checked) .room-picker__room:nth-child(2),
+.room-picker:has(.wine-glass:nth-of-type(3) :checked) .room-picker__room:nth-child(3),
+.room-picker:has(.wine-glass:nth-of-type(4) :checked) .room-picker__room:nth-child(4),
+.room-picker:has(.wine-glass:nth-of-type(5) :checked) .room-picker__room:nth-child(5) {
+  visibility: visible;
+  opacity: 1;
+}
+
+.room-picker__image {
+  grid-area: 1 / 1;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+
+  @media (width >= 48rem) {
+    height: 0;
+    min-height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+.room-picker__image--high {
+  object-position: 50% 25%;
+}
+
+.room-picker__link {
+  grid-area: 1 / 1;
+  align-self: end;
+  padding: calc(2 * var(--space-7)) var(--space-5) var(--space-4);
+  background: linear-gradient(to top, var(--color-shade) 5rem, transparent);
+  color: var(--color-text-inverse);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 600;
+
+  --accent-color: var(--color-accent-inverse);
+  --accent-text: var(--color-accent-inverse-text);
+}

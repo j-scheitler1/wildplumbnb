@@ -1,0 +1,28 @@
+.staggered {
+  display: grid;
+  gap: var(--space-7);
+  padding: var(--space-7) var(--gutter);
+
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(2, 1fr);
+    align-items: start;
+  }
+}
+
+.staggered__item {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: start;
+}
+
+.staggered__item:nth-child(even) {
+  @media (width >= 48rem) {
+    margin-top: calc(2 * var(--space-7));
+  }
+}
+
+.staggered__image {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+}
