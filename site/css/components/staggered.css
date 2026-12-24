@@ -15,8 +15,7 @@
   justify-items: start;
 }
 
-/* A lone pair sits level. */
-.staggered:has(> :nth-child(3)) .staggered__item:nth-child(even) {
+.staggered__item:nth-child(even) {
   @media (width >= 48rem) {
     margin-top: calc(2 * var(--space-7));
   }

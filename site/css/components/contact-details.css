@@ -1,0 +1,21 @@
+.contact-details {
+  display: grid;
+  gap: var(--space-6);
+  padding: var(--space-7) var(--gutter);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.contact-details__item {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+  justify-items: start;
+  font-size: var(--text-lg);
+}
+
+.contact-details__heading {
+  font-size: var(--text-2xl);
+}
