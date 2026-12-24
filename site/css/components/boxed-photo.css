@@ -52,6 +52,11 @@
 
   --accent-color: var(--color-accent-inverse);
   --accent-text: var(--color-accent-inverse-text);
+
+  @media (width >= 64rem) {
+    background: var(--color-shade);
+    backdrop-filter: blur(var(--blur-haze));
+  }
 }
 
 /* Narrow screens can't fit both signs, so they keep the left one in view. */
@@ -79,6 +84,7 @@
   padding: var(--space-6) var(--gutter);
   background: none;
   color: var(--color-text);
+  backdrop-filter: none;
 
   --accent-color: var(--color-accent);
   --accent-text: var(--color-accent-text);
