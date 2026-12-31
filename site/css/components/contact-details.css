@@ -4,7 +4,15 @@
   padding: var(--space-7) var(--gutter);
 
   @media (width >= 48rem) {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: auto 1fr;
+    column-gap: var(--space-7);
+  }
+}
+
+.contact-details__map {
+  @media (width >= 48rem) {
+    grid-area: 1 / 2 / -1;
   }
 }
 

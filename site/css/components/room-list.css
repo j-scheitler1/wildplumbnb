@@ -1,0 +1,30 @@
+.room-list {
+  display: grid;
+  gap: var(--space-7) var(--space-5);
+  padding: 0 var(--gutter) var(--space-7);
+
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.room-list__intro {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+
+  @media (width >= 40rem) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Fills the space beside a pair of rooms, so the row has no gap. */
+.room-list__intro--beside {
+  @media (width >= 64rem) {
+    grid-column: auto;
+  }
+}

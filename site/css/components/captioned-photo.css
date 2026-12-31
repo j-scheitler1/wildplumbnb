@@ -19,6 +19,10 @@
   }
 }
 
+.captioned-photo__image--high {
+  object-position: 50% 0;
+}
+
 /* The shade fades out past the text, as it does on the page banners. */
 .captioned-photo__text {
   position: relative;
