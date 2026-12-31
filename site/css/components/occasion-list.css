@@ -1,0 +1,58 @@
+.occasion-list {
+  display: grid;
+  gap: var(--space-7) var(--space-5);
+  padding: var(--space-7) var(--gutter);
+
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.occasion-list__item {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+  justify-items: start;
+}
+
+.occasion-list__item--lead {
+  @media (width >= 40rem) {
+    grid-column: 1 / -1;
+  }
+
+  @media (width >= 64rem) {
+    grid-template-columns: 8fr 4fr;
+    gap: var(--space-7);
+    align-items: end;
+  }
+}
+
+.occasion-list__text {
+  display: grid;
+  gap: var(--space-4);
+}
+
+/* Smaller than the lead heading, so the longest name fits a narrow column. */
+.occasion-list__title {
+  font-size: var(--text-xl);
+}
+
+.occasion-list__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  @media (width >= 64rem) {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+.occasion-list__image--lead {
+  @media (width >= 64rem) {
+    aspect-ratio: 3 / 2;
+  }
+}

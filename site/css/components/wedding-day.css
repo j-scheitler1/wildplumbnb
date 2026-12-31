@@ -1,0 +1,37 @@
+/* The day in order, with photos of different sizes stepping down the page. */
+.wedding-day {
+  display: grid;
+  gap: var(--space-7);
+  padding: var(--space-7) var(--gutter);
+
+  @media (width >= 48rem) {
+    grid-template-columns: 5fr 7fr;
+    grid-template-rows: auto 1fr;
+    column-gap: var(--space-7);
+  }
+}
+
+.wedding-day__moment {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+  justify-items: start;
+}
+
+/* Starts lower than the first moment, so the eye moves down as it crosses the page. */
+.wedding-day__moment--main {
+  @media (width >= 48rem) {
+    grid-area: 1 / 2 / -1;
+    padding-top: calc(3 * var(--space-7));
+  }
+}
+
+.wedding-day__image {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.wedding-day__image--tall {
+  aspect-ratio: 4 / 5;
+}
